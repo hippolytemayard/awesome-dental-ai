@@ -88,6 +88,8 @@ main_conference:
   - Dinggang Shen
   - Zhiming Cui
   lncs: 15005
+  links:
+    code: https://github.com/ShanghaiTech-IMPACT/CeLDA/
 - title: 'DCrownFormer: Morphology-aware Point-to-Mesh Generation Transformer for Dental Crown Prosthesis from 3D Scan Data of Antagonist and Preparation Teeth'
   modality: IOS
   task: Crown generation
@@ -103,7 +105,8 @@ main_conference:
   - Jun-Min Kim
   - Won-Jin Yi
   lncs: 15006
-  title_check: true
+  links:
+    page: https://papers.miccai.org/miccai-2024/194-Paper0638.html
 - title: 'FD-SOS: Vision-Language Open-Set Detectors for Bone Fenestration and Dehiscence Detection from Intraoral Images'
   modality: Intraoral photos
   task: Detection / VLM
@@ -140,8 +143,7 @@ main_conference:
   lncs: 15012
   links:
     page: https://papers.miccai.org/miccai-2024/626-Paper2968.html
-    code: https://github.com/chenlindu/DentalVLM
-  modality_check: true
+    code: https://github.com/CDchenlin/DentalVLM
 - title: 'PX2Tooth: Reconstructing the 3D Point Cloud Teeth from a Single Panoramic X-ray'
   modality: Panoramic → 3D
   task: Reconstruction
@@ -206,6 +208,8 @@ main_conference:
   - Dinggang Shen
   - Zhiming Cui
   lncs: 15007
+  links:
+    code: https://github.com/ShanghaiTech-IMPACT/TeethDreamer
 - title: Weakly Supervised Tooth Instance Segmentation on 3D Dental Models with Multi-Label Learning
   modality: IOS
   task: Segmentation

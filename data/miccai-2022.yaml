@@ -4,7 +4,7 @@ sources:
   main_index: https://conferences.miccai.org/2022/papers/
 search:
   date: '2026-12-01'
-  coverage: 'Full title index screened twice (semantic pass + substring pass). Titles and paper numbers only: authors and LNCS volume still to add.'
+  coverage: Full title index screened twice (semantic pass + substring pass). Authors and paper pages added for the core entries.
   keywords:
   - tooth
   - teeth
@@ -39,26 +39,71 @@ search:
   - skull
 main_conference:
 - title: 'CephalFormer: Incorporating Global Structure Constraint into Visual Features for General Cephalometric Landmark Detection'
-  modality: Lateral cephalogram / CBCT
+  modality: Lateral cephalogram + CBCT
   task: Landmarks
   scope: core
   number: 086
-  modality_check: true
+  authors:
+  - Yankai Jiang
+  - Yiming Li
+  - Xinyue Wang
+  - Yubo Tao
+  - Jun Lin
+  - Hai Lin
+  links:
+    page: https://conferences.miccai.org/2022/papers/086-Paper0497.html
 - title: Curvature-enhanced Implicit Function Network for High-quality Tooth Model Generation from CBCT Images
-  modality: CBCT
+  modality: CBCT + IOS
   task: Reconstruction
   scope: core
   number: '119'
+  authors:
+  - Yu Fang
+  - Zhiming Cui
+  - Lei Ma
+  - Lanzhuju Mei
+  - Bojun Zhang
+  - Yue Zhao
+  - Zhihao Jiang
+  - Yiqiang Zhan
+  - Yongsheng Pan
+  - Min Zhu
+  - Dinggang Shen
+  links:
+    page: https://conferences.miccai.org/2022/papers/119-Paper0756.html
 - title: 'DentalPointNet: Landmark Localization on High-Resolution 3D Digital Dental Models'
-  modality: IOS
+  modality: 3D dental models
   task: Landmarks
   scope: core
   number: '150'
+  authors:
+  - Yankun Lang
+  - Xiaoyang Chen
+  - Hannah H. Deng
+  - Tianshu Kuang
+  - Joshua C. Barber
+  - Jaime Gateno
+  - Pew-Thian Yap
+  - James J. Xia
+  links:
+    page: https://conferences.miccai.org/2022/papers/150-Paper0632.html
 - title: Multi-task video enhancement for dental interventions
   modality: Intraoral video
   task: Enhancement
   scope: core
   number: '345'
+  authors:
+  - Efklidis Katsaros
+  - Piotr K. Ostrowski
+  - Krzysztof Włódarczak
+  - Emilia Lewandowska
+  - Jacek Ruminski
+  - Damian Siupka-Mróz
+  - Łukasz Lassmann
+  - Anna Jezierska
+  - Daniel Węsierski
+  links:
+    page: https://conferences.miccai.org/2022/papers/345-Paper2559.html
 - title: Deep Learning-based Facial Appearance Simulation Driven by Surgically Planned Craniomaxillofacial Bony Movement
   modality: CT / surface
   task: Surgical simulation

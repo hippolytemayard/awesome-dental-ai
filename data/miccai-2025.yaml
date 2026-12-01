@@ -50,7 +50,7 @@ main_conference:
   - Lei Ma
   lncs: 15968
 - title: Adapting Foundation Model for Dental Caries Detection with Dual-View Co-Training
-  modality: Panoramic + intraoral X-ray
+  modality: Panoramic
   task: Detection
   scope: core
   authors:
@@ -60,7 +60,8 @@ main_conference:
   - Dinggang Shen
   - Zhiming Cui
   lncs: 15975
-  modality_check: true
+  links:
+    code: https://github.com/ShanghaiTech-IMPACT/DVCTNet
 - title: 'Contour Makes It Stronger: Cross-Domain Cephalometric Landmark Detection Based on Contour Priors'
   modality: Lateral cephalogram
   task: Landmarks
@@ -104,7 +105,7 @@ main_conference:
   - Youyi Zheng
   lncs: 15967
 - title: Geometric-Guided Few-Shot Dental Landmark Detection with Human-Centric Foundation Model
-  modality: Intraoral photos
+  modality: CBCT
   task: Landmarks
   scope: core
   authors:
@@ -116,7 +117,9 @@ main_conference:
   - Yanqi Yang
   - Xiaomeng Li
   lncs: 15964
-  modality_check: true
+  links:
+    arxiv: https://arxiv.org/abs/2507.04710
+    code: https://github.com/xmed-lab/GeoSapiens
 - title: 'GEPAR3D: Geometry Prior-Assisted Learning for 3D Tooth Segmentation'
   modality: CBCT
   task: Segmentation
@@ -221,7 +224,6 @@ main_conference:
   - Xiaohang Guan
   - Tao Li
   lncs: 15972
-  modality_check: true
 - title: 'VBCD: A Voxel-Based Framework for Personalized Dental Crown Design'
   modality: IOS
   task: Crown generation

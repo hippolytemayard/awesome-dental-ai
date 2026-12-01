@@ -7,11 +7,11 @@ Seed lists. Datasets have their own page: [datasets](datasets.md).
 | Name | What | Links |
 |---|---|---|
 | MMOral / OralGPT | Panoramic X-ray instruction dataset, benchmark and VLM (NeurIPS 2025 D&B) | [link](https://arxiv.org/abs/2509.09254) · [link](https://github.com/isjinghao/OralGPT) · [link](https://huggingface.co/OralGPT) |
-| arXiv 2511.22055 ⚠︎ check | Cited by IOSVLM next to OralGPT-Omni; title not read yet | [link](https://arxiv.org/abs/2511.22055) |
+| OralGPT-Omni | Dental multimodal LLM across imaging types; TRACE-CoT reasoning dataset and MMOral-Uni benchmark | [link](https://arxiv.org/abs/2511.22055) |
 | OralGPT-Plus | Agentic VLM with visual tools for panoramic analysis; MMOral-X benchmark | [link](https://arxiv.org/abs/2603.06366) |
-| OralAgent ⚠︎ check | Repository given as seed; content not read yet | [link](https://github.com/isjinghao/OralAgent) |
-| T-Mamba ⚠︎ check | Seed paper and repository; title not read yet | [link](https://arxiv.org/abs/2404.01065) · [link](https://github.com/isjinghao/T-Mamba) |
-| DentalVLM | Code of 'Prompting Vision-Language Models for Dental Notation Aware Abnormality Detection' (MICCAI 2024) | [link](https://github.com/chenlindu/DentalVLM) |
+| OralAgent † | Repository given as seed; content not read yet | [link](https://github.com/isjinghao/OralAgent) |
+| T-Mamba | Unified 2D and 3D tooth segmentation with a Vision Mamba backbone; introduces the TED3 panoramic dataset | [link](https://arxiv.org/abs/2404.01065) · [link](https://github.com/isbrycee/T-Mamba) |
+| DentalVLM | Code of 'Prompting Vision-Language Models for Dental Notation Aware Abnormality Detection' (MICCAI 2024) | [link](https://github.com/CDchenlin/DentalVLM) · [link](https://papers.miccai.org/miccai-2024/626-Paper2968.html) |
 | U-Mamba2 / U-Mamba2-SSL | CBCT segmentation models, ToothFairy3 and STSR 2025 entries | [link](https://arxiv.org/abs/2509.12069) · [link](https://arxiv.org/abs/2509.20154) · [link](https://github.com/zhiqin1998/UMamba2) |
 | ToothSeg | CBCT tooth instance segmentation and numbering, code and models | [link](https://github.com/MIC-DKFZ/ToothSeg) |
 | CephViT | Cephalometric landmark model (ODIN 2026) | [link](https://arxiv.org/abs/2608.16535) |
@@ -44,19 +44,23 @@ Counted from `data/miccai-*.yaml` (editions with full author lists only).
 
 | Author | Papers |
 |---|---|
-| Zhiming Cui | 5 |
-| Dinggang Shen | 4 |
+| Zhiming Cui | 6 |
+| Dinggang Shen | 5 |
+| Tianshu Kuang | 4 |
+| Jaime Gateno | 4 |
 | Han Wu | 3 |
+| Lanzhuju Mei | 3 |
 | Sang-Heon Lim | 3 |
 | Won-Jin Yi | 3 |
 | Jungwook Lee | 3 |
 | Daeseung Kim | 3 |
-| Tianshu Kuang | 3 |
+| Hannah H. Deng | 3 |
 | Michael A. K. Liebschner | 3 |
-| Jaime Gateno | 3 |
 | Pingkun Yan | 3 |
 | Guangshun Wei | 3 |
 | Shaojie Zhuang | 3 |
 | Yuanfeng Zhou | 3 |
 | SeungKwan Jo | 3 |
 | Minyoung Chung | 3 |
+
+† One field of this entry is inferred and not yet confirmed at the source.

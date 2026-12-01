@@ -3,9 +3,9 @@ search:
   method: 'Two tiers. ''source'': the dataset''s own page, repository or paper was read (size, access, licence as stated there). ''review'': the row comes only from Table 1 of Zhou et al., ''Deep Learning in Dental Image Analysis: A Systematic Review of Datasets, Methodologies, and Emerging Challenges''
     (arXiv 2510.20634), and still has to be opened.'
   not_read:
-  - 'PMC11633071 (Uribe et al., review of public dental datasets): blocked by a browser check'
-  - Individual Ditto dataset pages other than ToothFairy3
-  - Zenodo, OSF and Kaggle licence fields
+  - 'PMC11633071 (review of public dental datasets): blocked by a browser check'
+  - 'Scientific Data pages for MMDental and the intraoral caries dataset: not reachable'
+  - OSF and Kaggle licence fields
 datasets:
 - name: ToothFairy3
   group: CBCT
@@ -26,8 +26,8 @@ datasets:
   size: 480 volumes
   task: 42 maxillofacial classes
   year: 2024
-  licence: not stated on index page
-  commercial_use: unclear
+  licence: CC BY-NC-SA 4.0
+  commercial_use: 'no'
   access: account required
   link: https://ditto.ing.unimore.it/toothfairy2
   paper: CVPR 2025; MedIA 2026
@@ -39,21 +39,21 @@ datasets:
   size: 153 dense + 290 sparse volumes
   task: Inferior alveolar canal
   year: 2023
-  licence: not stated on index page
-  commercial_use: unclear
+  licence: CC BY-NC-SA 4.0
+  commercial_use: 'no'
   access: account required
   link: https://ditto.ing.unimore.it/toothfairy
   paper: IEEE TMI 2024
   checked: source
-  note: The review prints 347.
+  note: ''
 - name: Maxillo
   group: CBCT
   modality: CBCT
-  size: 91 dense + 256 sparse volumes
+  size: 347 volumes (91 dense + 256 sparse)
   task: Inferior alveolar canal
   year: 2022
-  licence: not stated on index page
-  commercial_use: unclear
+  licence: CC BY-NC-SA 4.0
+  commercial_use: 'no'
   access: account required
   link: https://ditto.ing.unimore.it/maxillo
   paper: CVPR 2022; IEEE Access 2022
@@ -65,8 +65,8 @@ datasets:
   size: 625 cases
   task: Surgical report generation
   year: 2026
-  licence: not stated on index page
-  commercial_use: unclear
+  licence: CC BY-NC-SA 4.0
+  commercial_use: 'no'
   access: account required
   link: https://ditto.ing.unimore.it/toothfairy4
   paper: ODIN 2026
@@ -91,8 +91,8 @@ datasets:
   size: 423 volumes
   task: '19 classes: pulp, root canals, IAN (semantic + instance)'
   year: 2024
-  licence: not stated on index page
-  commercial_use: unclear
+  licence: CC BY-NC-SA 4.0
+  commercial_use: 'no'
   access: account required
   link: https://ditto.ing.unimore.it/pulpy3d
   paper: MICCAI 2024
@@ -114,16 +114,16 @@ datasets:
 - name: STS-3D-Tooth
   group: CBCT
   modality: CBCT
-  size: 148,400 unlabelled scans + 8,800 masks (paper figures; slices, not volumes, to confirm)
+  size: 148,400 unlabelled scans + 8,800 masks, as stated on the record
   task: Tooth segmentation, semi-supervised
   year: 2025
-  licence: CC BY 4.0 per a Hugging Face mirror; Zenodo record to check
-  commercial_use: unclear
-  access: open (Zenodo)
+  licence: CC BY 4.0
+  commercial_use: 'yes'
+  access: open (Zenodo, 31.8 GB)
   link: https://zenodo.org/records/10597292
   paper: Scientific Data 2025
   checked: source
-  note: A Hugging Face mirror describes 371 volumes, 32 labelled.
+  note: 'A Hugging Face mirror describes 371 volumes, 32 labelled: the record''s ''scans'' are likely slices.'
 - name: GEPAR3D external test set
   group: CBCT
   modality: CBCT
@@ -228,7 +228,7 @@ datasets:
   paper: Zhou et al. 2025 review, Table 1
   checked: review
   note: ''
-- name: TED
+- name: TED3
   group: Panoramic
   modality: Panoramic
   size: 12,451 images (10k train / 2.45k test), 23 GB
@@ -238,7 +238,7 @@ datasets:
   commercial_use: yes, per tag
   access: open
   link: https://huggingface.co/datasets/Bryceee/TED
-  paper: T-Mamba
+  paper: T-Mamba (arXiv 2404.01065)
   checked: source
   note: ''
 - name: MMOral
@@ -286,9 +286,9 @@ datasets:
   size: 4,000 images, 900 masks (children and adults)
   task: Tooth segmentation, semi-supervised
   year: 2025
-  licence: Zenodo record to check
-  commercial_use: unclear
-  access: open (Zenodo)
+  licence: CC BY 4.0
+  commercial_use: 'yes'
+  access: open (Zenodo, 31.8 GB)
   link: https://zenodo.org/records/10597292
   paper: Scientific Data 2025
   checked: source
@@ -585,8 +585,8 @@ datasets:
   size: 200 paired upper/lower scans
   task: Occlusion classes
   year: 2025
-  licence: not stated on index page
-  commercial_use: unclear
+  licence: CC BY-NC-SA 4.0
+  commercial_use: 'no'
   access: account required
   link: https://ditto.ing.unimore.it/bits2bites
   paper: ODIN 2025
@@ -598,8 +598,8 @@ datasets:
   size: 1,000 patients
   task: Orthodontic report generation
   year: 2026
-  licence: not stated on index page
-  commercial_use: unclear
+  licence: CC BY-NC-SA 4.0
+  commercial_use: 'no'
   access: account required
   link: https://ditto.ing.unimore.it/bite2text
   paper: ECCV 2026; ODIN 2026
@@ -663,8 +663,8 @@ datasets:
   size: 5,000 photos, 1,000 patients
   task: View labels, tooth instance masks with FDI numbers
   year: 2026
-  licence: not stated on index page
-  commercial_use: unclear
+  licence: CC BY-NC-SA 4.0
+  commercial_use: 'no'
   access: account required
   link: https://ditto.ing.unimore.it/iop-compass
   paper: ODIN 2026

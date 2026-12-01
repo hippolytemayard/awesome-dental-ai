@@ -5,11 +5,10 @@ models_and_benchmarks:
   - https://arxiv.org/abs/2509.09254
   - https://github.com/isjinghao/OralGPT
   - https://huggingface.co/OralGPT
-- name: arXiv 2511.22055
-  what: Cited by IOSVLM next to OralGPT-Omni; title not read yet
+- name: OralGPT-Omni
+  what: Dental multimodal LLM across imaging types; TRACE-CoT reasoning dataset and MMOral-Uni benchmark
   links:
   - https://arxiv.org/abs/2511.22055
-  check: true
 - name: OralGPT-Plus
   what: Agentic VLM with visual tools for panoramic analysis; MMOral-X benchmark
   links:
@@ -20,15 +19,15 @@ models_and_benchmarks:
   - https://github.com/isjinghao/OralAgent
   check: true
 - name: T-Mamba
-  what: Seed paper and repository; title not read yet
+  what: Unified 2D and 3D tooth segmentation with a Vision Mamba backbone; introduces the TED3 panoramic dataset
   links:
   - https://arxiv.org/abs/2404.01065
-  - https://github.com/isjinghao/T-Mamba
-  check: true
+  - https://github.com/isbrycee/T-Mamba
 - name: DentalVLM
   what: Code of 'Prompting Vision-Language Models for Dental Notation Aware Abnormality Detection' (MICCAI 2024)
   links:
-  - https://github.com/chenlindu/DentalVLM
+  - https://github.com/CDchenlin/DentalVLM
+  - https://papers.miccai.org/miccai-2024/626-Paper2968.html
 - name: U-Mamba2 / U-Mamba2-SSL
   what: CBCT segmentation models, ToothFairy3 and STSR 2025 entries
   links:

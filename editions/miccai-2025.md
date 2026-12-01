@@ -9,6 +9,7 @@ Daejeon, South Korea. Search run on 2026-12-01. Index: https://papers.miccai.org
 | Modality | Task | Paper | First author | Ref | Links |
 |---|---|---|---|---|---|
 | CBCT | Segmentation | GEPAR3D: Geometry Prior-Assisted Learning for 3D Tooth Segmentation | Tomasz Szczepański et al. | LNCS 15961 | – |
+| CBCT | Landmarks | Geometric-Guided Few-Shot Dental Landmark Detection with Human-Centric Foundation Model | Anbang Wang et al. | LNCS 15964 | [arXiv](https://arxiv.org/abs/2507.04710) · [code](https://github.com/xmed-lab/GeoSapiens) |
 | CBCT | Detection | PolarDETR: Enhancing Interpretability in Multi-modal Methods for Jawbone Lesion Detection in CBCT | Yuxuan Yang et al. | LNCS 15960 | – |
 | Dental education | LLM agents | DentEval: Fine-tuning-Free Expert-Aligned Assessment in Dental Education via LLM Agents | Xinyu Deng et al. | LNCS 15964 | – |
 | IOS | Landmarks | End-to-End 3D Tooth Landmark Detection with Fuzzy Tooth Localization | Kaibo Shi et al. | LNCS 15967 | – |
@@ -17,12 +18,11 @@ Daejeon, South Korea. Search run on 2026-12-01. Index: https://papers.miccai.org
 | IOS | Crown generation | VBCD: A Voxel-Based Framework for Personalized Dental Crown Design | Linda Wei et al. | LNCS 15967 | – |
 | IOS / 3D teeth | Generation | 3D Dynamic Prediction of Missing Teeth in Diverse Patterns via Centroid-prompted Diffusion Model | Zongrui Ji et al. | LNCS 15968 | – |
 | IOS / 3D teeth | Generation | DuoDent: Tooth Generation using Dual-Stream Diffusion with Normal Consistency | Doeyoung Kwon et al. | LNCS 15975 | – |
-| Intraoral photos | Landmarks | Geometric-Guided Few-Shot Dental Landmark Detection with Human-Centric Foundation Model ⚠︎ check modality | Anbang Wang et al. | LNCS 15964 | – |
 | Intraoral ultrasound | Segmentation | OralSAM: One-shot Segmentation for Intraoral Ultrasound Videos with Adaptive Feature Correlation and Self-prompting Strategy | Logiraj Kumaralingam et al. | LNCS 15966 | – |
 | Lateral cephalogram | Landmarks | Contour Makes It Stronger: Cross-Domain Cephalometric Landmark Detection Based on Contour Priors | Xinyue Liang et al. | LNCS 15966 | – |
+| Panoramic | Detection | Adapting Foundation Model for Dental Caries Detection with Dual-View Co-Training | Tao Luo et al. | LNCS 15975 | [code](https://github.com/ShanghaiTech-IMPACT/DVCTNet) |
 | Panoramic | Detection / dataset | PerioDet: Large-Scale Panoramic Radiograph Benchmark for Clinical-Oriented Apical Periodontitis Detection | Xiaocheng Fang et al. | LNCS 15975 | – |
-| Panoramic | Staging / dataset | Towards Automated Pediatric Dental Development Staging: A Dataset and Model ⚠︎ check modality | Peng Wang et al. | LNCS 15972 | – |
-| Panoramic + intraoral X-ray | Detection | Adapting Foundation Model for Dental Caries Detection with Dual-View Co-Training ⚠︎ check modality | Tao Luo et al. | LNCS 15975 | – |
+| Panoramic | Staging / dataset | Towards Automated Pediatric Dental Development Staging: A Dataset and Model | Peng Wang et al. | LNCS 15972 | – |
 | Periapical X-ray | Dataset / segmentation | PRAD: Periapical Radiograph Analysis Dataset and Benchmark Model Development | Zhenhuan Zhou et al. | LNCS 15972 | – |
 
 ## Main conference — adjacent: TMJ, maxillofacial surgery, craniofacial (3)

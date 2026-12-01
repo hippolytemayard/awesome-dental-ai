@@ -9,14 +9,14 @@ Strasbourg, France (virtual). Search run on 2026-12-01. Index: https://miccai202
 | Modality | Task | Paper | First author | Ref | Links |
 |---|---|---|---|---|---|
 | IOS | Landmarks | DLLNet: An Attention-based Deep Learning Method for Dental Landmark Localization on High-Resolution 3D Digital Dental Models | – | #Paper0733 | – |
-| Panoramic | Classification | A Location Constrained Dual-branch Network for Reliable Diagnosis of Jaw Tumors and Cysts ⚠︎ check modality | – | #Paper0461 | – |
+| Panoramic | Classification | A Location Constrained Dual-branch Network for Reliable Diagnosis of Jaw Tumors and Cysts † | – | #Paper0461 | – |
 | Panoramic | Detection / reporting | DeepOPG: Improving Orthopantomogram Finding Summarization with Weak Supervision | – | #Paper1128 | – |
 
 ## Main conference — adjacent: TMJ, maxillofacial surgery, craniofacial (3)
 
 | Modality | Task | Paper | First author | Ref | Links |
 |---|---|---|---|---|---|
-| CBCT | Correspondence | Spectral Embedding Approximation and Descriptor Learning for Craniofacial Volumetric Image Correspondence ⚠︎ check modality | – | #Paper1738 | – |
+| CBCT | Correspondence | Spectral Embedding Approximation and Descriptor Learning for Craniofacial Volumetric Image Correspondence † | – | #Paper1738 | – |
 | CT / surface | Surgical planning | A self-supervised deep framework for reference bony shape estimation in orthognathic surgical planning | – | #Paper0731 | – |
 | CT / surface | Surgical simulation | Deep Simulation of Facial Appearance Changes Following Craniomaxillofacial Bony Movements in Orthognathic Surgical Planning | – | #Paper0264 | – |
 
@@ -25,3 +25,5 @@ Strasbourg, France (virtual). Search run on 2026-12-01. Index: https://miccai202
 - One-Shot Medical Landmark Detection (may use a cephalometric benchmark: to check)
 - You Only Learn Once: Universal Anatomical Landmark Detection (same)
 - Projection-wise Disentangling for Fair and Interpretable Representation Learning: Application to 3D Facial Shape Analysis
+
+† One field of this entry is inferred and not yet confirmed at the source.

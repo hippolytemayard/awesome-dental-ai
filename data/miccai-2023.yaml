@@ -4,7 +4,7 @@ sources:
   main_index: https://conferences.miccai.org/2023/papers/
 search:
   date: '2026-12-01'
-  coverage: 'Full title index screened twice (semantic pass + substring pass). The index gives titles and paper numbers only: authors and LNCS volume still to add.'
+  coverage: 'Full title index screened twice (semantic pass + substring pass). The index gives titles and paper numbers only: authors are filled in where the paper page was opened.'
   keywords:
   - tooth
   - teeth
@@ -90,11 +90,31 @@ main_conference:
   task: Implant planning
   scope: core
   number: '641'
+  authors:
+  - Xinquan Yang
+  - Jinheng Xie
+  - Xuguang Li
+  - Xuechen Li
+  - Xin Li
+  - Linlin Shen
+  - Yongqiang Deng
+  links:
+    page: https://conferences.miccai.org/2023/papers/641-Paper2196.html
 - title: Transformer-based tooth segmentation, identification and pulp calcification recognition in CBCT
   modality: CBCT
   task: Segmentation / classification
   scope: core
   number: '670'
+  authors:
+  - Shangxuan Li
+  - Chichi Li
+  - Yu Du
+  - Li Ye
+  - Yanshu Fang
+  - Cheng Wang
+  - Wu Zhou
+  links:
+    page: https://conferences.miccai.org/2023/papers/670-Paper2643.html
 - title: 'TSegFormer: 3D Tooth Segmentation in Intraoral Scans with Geometry Guided Transformer'
   modality: IOS
   task: Segmentation

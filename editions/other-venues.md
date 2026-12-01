@@ -9,8 +9,8 @@ Search run on 2026-12-01.
 | Year | Venue | Modality | Task | Paper | First author | Ref / links |
 |---|---|---|---|---|---|---|
 | 2026 | MIDL | CBCT / CT | Generation | Flow Matching for 3D Craniofacial Skeletal Data Generation (adjacent) | Melacini | PMLR 315:1044-1064 · [url](https://proceedings.mlr.press/v315/) |
-| 2025 | MIDL | Lateral cephalogram | Staging | Learning from a Few Shots: Data-efficient Cervical Vertebral Maturation Assessment ⚠︎ check scope | – | PMLR 301:1403-1417 · [url](https://proceedings.mlr.press/v301/) |
-| 2023 | MIDL | IOS | Segmentation | Model Adaptive Tooth Segmentation ⚠︎ check modality | Ruizhe Chen | PMLR 227:775-798 · [url](https://proceedings.mlr.press/v227/) |
+| 2025 | MIDL | Lateral cephalogram | Staging | Learning from a Few Shots: Data-efficient Cervical Vertebral Maturation Assessment † | – | PMLR 301:1403-1417 · [url](https://proceedings.mlr.press/v301/) |
+| 2023 | MIDL | IOS | Segmentation | Model Adaptive Tooth Segmentation † | Ruizhe Chen | PMLR 227:775-798 · [url](https://proceedings.mlr.press/v227/) |
 | 2022 | MIDL | Bitewing | Classification | Interpretable and Interactive Deep Multiple Instance Learning for Dental Caries Classification in Bitewing X-rays | Benjamin Bergner | PMLR 172:130-149 · [url](https://proceedings.mlr.press/v172/) |
 | 2022 | MIDL | IOS | Segmentation | Unsupervised Pre-training Improves Tooth Segmentation in 3-Dimensional Intraoral Mesh Scans | Xiaoxuan He | PMLR 172:493-507 · [url](https://proceedings.mlr.press/v172/) |
 | 2020 | MIDL | Lateral cephalogram | Landmarks | Locating Cephalometric X-Ray Landmarks with Foveated Pyramid Attention | Logan Gilmour | PMLR 121:262-276 · [url](https://proceedings.mlr.press/v121/) |
@@ -21,7 +21,7 @@ Search run on 2026-12-01.
 
 | Year | Venue | Modality | Task | Paper | First author | Ref / links |
 |---|---|---|---|---|---|---|
-| 2024 | AAAI | Panoramic → 3D | Reconstruction | NeBLa: Neural Beer-Lambert for 3D Reconstruction of Oral Structures from Panoramic Radiographs ⚠︎ check title | – | pp. 4433-4441 |
+| 2024 | AAAI | Panoramic → 3D | Reconstruction | NeBLa: Neural Beer-Lambert for 3D Reconstruction of Oral Structures from Panoramic Radiographs † | – | pp. 4433-4441 |
 | 2023 | BMVC | Facial / intraoral photos | Generation | 3D Structure-guided Network for Tooth Alignment in 2D Photograph | Yulong Dou | [code](https://github.com/ShanghaiTech-IMPACT/3D-Structure-guided-Network-for-Tooth-Alignment-in-2D-Photograph) |
 | 2026 | CVPR | IOS + intraoral photos | Segmentation | Photo-Guided Tooth Segmentation on 3D Oral Scan Model | Shaojie Zhuang | [url](https://cvpr.thecvf.com/virtual/2026/poster/36682) |
 | 2025 | CVPR | IOS | Segmentation | 3D Dental Model Segmentation with Geometrical Boundary Preserving | – | [code](https://github.com/XiShuFan/CrossTooth_CVPR2025) |
@@ -74,3 +74,5 @@ Search run on 2026-12-01.
 | 2020 | Medical Image Analysis | IOS | Segmentation | TSegNet: An Efficient and Accurate Tooth Segmentation Network on 3D Dental Model | Zhiming Cui | – |
 | 2022 | Nature Communications | CBCT | Segmentation | A Fully Automatic AI System for Tooth and Alveolar Bone Segmentation from Cone-beam CT Images | Zhiming Cui | [code](https://github.com/ErdanC/Tooth-and-alveolar-bone-segmentation-from-CBCT) |
 | 2025 | npj Digital Medicine | Radiographs | Clinical validation | A Novel AI-Powered Radiographic Analysis Surpasses Specialists in Stage II–IV Periodontitis Detection: A Multicenter Diagnostic Study | Yuan Li | – |
+
+† One field of this entry is inferred and not yet confirmed at the source.

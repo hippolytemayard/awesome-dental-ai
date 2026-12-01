@@ -4,7 +4,7 @@
 
 **Method.** Two tiers. 'source': the dataset's own page, repository or paper was read (size, access, licence as stated there). 'review': the row comes only from Table 1 of Zhou et al., 'Deep Learning in Dental Image Analysis: A Systematic Review of Datasets, Methodologies, and Emerging Challenges' (arXiv 2510.20634), and still has to be opened.
 
-**Not read:** PMC11633071 (Uribe et al., review of public dental datasets): blocked by a browser check; Individual Ditto dataset pages other than ToothFairy3; Zenodo, OSF and Kaggle licence fields.
+**Not read:** PMC11633071 (review of public dental datasets): blocked by a browser check; Scientific Data pages for MMDental and the intraoral caries dataset: not reachable; OSF and Kaggle licence fields.
 
 Commercial use is given only when the licence was read; 'unclear' means check before use.
 
@@ -13,16 +13,16 @@ Commercial use is given only when the licence was read; 'unclear' means check be
 | Dataset | Year | Modality | Size | Annotations / task | Licence | Commercial use | Access | Paper | Checked |
 |---|---|---|---|---|---|---|---|---|---|
 | [CBCT-Report](https://github.com/AImageLab-zip/CBCT-Report) | 2026 | CBCT + reports | 893 reports on 529 ToothFairy3 volumes | Ontology-grounded findings (13 types) | not checked | unclear | public repository | MICCAI 2026 | source |
-| [ToothFairy4](https://ditto.ing.unimore.it/toothfairy4) | 2026 | CBCT + reports | 625 cases | Surgical report generation | not stated on index page | unclear | account required | ODIN 2026 | source |
+| [ToothFairy4](https://ditto.ing.unimore.it/toothfairy4) | 2026 | CBCT + reports | 625 cases | Surgical report generation | CC BY-NC-SA 4.0 | no | account required | ODIN 2026 | source |
 | [GEPAR3D external test set](https://zenodo.org/records/15739014) | 2025 | CBCT | Scans from 2 Polish centres + masks derived from Cui et al. | Tooth segmentation with roots | not checked | unclear | restricted (Zenodo) | MICCAI 2025 | source |
 | [MMDental](https://www.nature.com/articles/s41597-025-05398-7) | 2025 | CBCT + medical records | 660 patients | Records, diagnoses, follow-ups | not checked | unclear | – | Scientific Data 2025 | source |
-| [STS-3D-Tooth](https://zenodo.org/records/10597292) | 2025 | CBCT | 148,400 unlabelled scans + 8,800 masks (paper figures; slices, not volumes, to confirm) *A Hugging Face mirror describes 371 volumes, 32 labelled.* | Tooth segmentation, semi-supervised | CC BY 4.0 per a Hugging Face mirror; Zenodo record to check | unclear | open (Zenodo) | Scientific Data 2025 | source |
+| [STS-3D-Tooth](https://zenodo.org/records/10597292) | 2025 | CBCT | 148,400 unlabelled scans + 8,800 masks, as stated on the record *A Hugging Face mirror describes 371 volumes, 32 labelled: the record's 'scans' are likely slices.* | Tooth segmentation, semi-supervised | CC BY 4.0 | yes | open (Zenodo, 31.8 GB) | Scientific Data 2025 | source |
 | [ToothFairy3](https://ditto.ing.unimore.it/toothfairy3) | 2025 | CBCT | 532 volumes (417 + 63 + 52), 2 scanners | 77 classes: teeth, pulps, canals, bones, sinuses | CC BY-NC-SA 4.0 | no | account required | MICCAI 2026 | source |
-| [Pulpy3D](https://ditto.ing.unimore.it/pulpy3d) | 2024 | CBCT | 423 volumes *The review prints 548.* | 19 classes: pulp, root canals, IAN (semantic + instance) | not stated on index page | unclear | account required | MICCAI 2024 | source |
-| [ToothFairy2](https://ditto.ing.unimore.it/toothfairy2) | 2024 | CBCT | 480 volumes *The review prints 530.* | 42 maxillofacial classes | not stated on index page | unclear | account required | CVPR 2025; MedIA 2026 | source |
-| [ToothFairy](https://ditto.ing.unimore.it/toothfairy) | 2023 | CBCT | 153 dense + 290 sparse volumes *The review prints 347.* | Inferior alveolar canal | not stated on index page | unclear | account required | IEEE TMI 2024 | source |
+| [Pulpy3D](https://ditto.ing.unimore.it/pulpy3d) | 2024 | CBCT | 423 volumes *The review prints 548.* | 19 classes: pulp, root canals, IAN (semantic + instance) | CC BY-NC-SA 4.0 | no | account required | MICCAI 2024 | source |
+| [ToothFairy2](https://ditto.ing.unimore.it/toothfairy2) | 2024 | CBCT | 480 volumes *The review prints 530.* | 42 maxillofacial classes | CC BY-NC-SA 4.0 | no | account required | CVPR 2025; MedIA 2026 | source |
+| [ToothFairy](https://ditto.ing.unimore.it/toothfairy) | 2023 | CBCT | 153 dense + 290 sparse volumes | Inferior alveolar canal | CC BY-NC-SA 4.0 | no | account required | IEEE TMI 2024 | source |
 | [Cui et al. multi-centre CBCT](https://github.com/ErdanC/Tooth-and-alveolar-bone-segmentation-from-CBCT) | 2022 | CBCT | 50 raw scans released (the review prints 150) | Tooth and alveolar bone segmentation | non-commercial academic use | no | application form | Nature Communications 2022 | source |
-| [Maxillo](https://ditto.ing.unimore.it/maxillo) | 2022 | CBCT | 91 dense + 256 sparse volumes | Inferior alveolar canal | not stated on index page | unclear | account required | CVPR 2022; IEEE Access 2022 | source |
+| [Maxillo](https://ditto.ing.unimore.it/maxillo) | 2022 | CBCT | 347 volumes (91 dense + 256 sparse) | Inferior alveolar canal | CC BY-NC-SA 4.0 | no | account required | CVPR 2022; IEEE Access 2022 | source |
 | STS 2023 / 2024 / 2025 challenge data | 2025 | CBCT + panoramic (2023-24), CBCT + IOS (2025) | 580 + 6,500 (2023); 350 + 2,400 (2024); 780 (2025) | Tooth and pulp segmentation, CBCT-IOS registration | not checked | unclear | – | Zhou et al. 2025 review, Table 1 | review |
 | Sehar et al. | 2025 | CBCT | 105 volumes | Tooth segmentation | not checked | unclear | – | Zhou et al. 2025 review, Table 1 | review |
 | Liang et al. | 2024 | CBCT | 300 volumes | Tooth and pulp / root canal segmentation | not checked | unclear | – | Zhou et al. 2025 review, Table 1 | review |
@@ -37,8 +37,8 @@ Commercial use is given only when the licence was read; 'unclear' means check be
 | [DVCT](https://github.com/ShanghaiTech-IMPACT/DVCTNet) | 2025 | Panoramic + intraoral verification | 2,000 images | Caries, dual-verified | non-commercial academic use | no | application form | MICCAI 2025 | source |
 | [MMOral](https://arxiv.org/abs/2509.09254) | 2025 | Panoramic + text | 20,563 images, 1.3M instruction instances | VLM instruction data and benchmark | not checked | unclear | – | NeurIPS 2025 D&B | source |
 | [OralXrays-9](https://github.com/Binz-Chan/CVPR2025_OralXrays-9) | 2025 | Panoramic | hospital-scale (count not read) | 9 anomaly classes, detection | not checked | unclear | public repository | CVPR 2025 | source |
-| [STS-2D-Tooth](https://zenodo.org/records/10597292) | 2025 | Panoramic | 4,000 images, 900 masks (children and adults) | Tooth segmentation, semi-supervised | Zenodo record to check | unclear | open (Zenodo) | Scientific Data 2025 | source |
-| [TED](https://huggingface.co/datasets/Bryceee/TED) | 2024 | Panoramic | 12,451 images (10k train / 2.45k test), 23 GB | Detection, segmentation | MIT (Hugging Face tag) | yes, per tag | open | T-Mamba | source |
+| [STS-2D-Tooth](https://zenodo.org/records/10597292) | 2025 | Panoramic | 4,000 images, 900 masks (children and adults) | Tooth segmentation, semi-supervised | CC BY 4.0 | yes | open (Zenodo, 31.8 GB) | Scientific Data 2025 | source |
+| [TED3](https://huggingface.co/datasets/Bryceee/TED) | 2024 | Panoramic | 12,451 images (10k train / 2.45k test), 23 GB | Detection, segmentation | MIT (Hugging Face tag) | yes, per tag | open | T-Mamba (arXiv 2404.01065) | source |
 | [DENTEX](https://huggingface.co/datasets/ibrahimhamamci/DENTEX) | 2023 | Panoramic | 3,903 images incl. 1,571 unlabelled (review count) *Treat as non-commercial until clarified.* | Quadrant, enumeration, diagnosis boxes | CONFLICT: paper says CC BY, Hugging Face card says CC BY-NC-SA 4.0 | unclear | open | arXiv 2305.19112 | source |
 | DentalDS | 2025 | Panoramic | 2,583 images | Pediatric dental development staging | not checked | unclear | – | MICCAI 2025 (per review) | review |
 | PerioDet benchmark | 2025 | Panoramic | large-scale (count not read) *Listed from the MICCAI 2025 paper title; dataset page not read.* | Apical periodontitis detection | not checked | unclear | – | MICCAI 2025 | review |
@@ -75,8 +75,8 @@ Commercial use is given only when the licence was read; 'unclear' means check be
 
 | Dataset | Year | Modality | Size | Annotations / task | Licence | Commercial use | Access | Paper | Checked |
 |---|---|---|---|---|---|---|---|---|---|
-| [Bite2Text](https://ditto.ing.unimore.it/bite2text) | 2026 | IOS + photos + reports | 1,000 patients | Orthodontic report generation | not stated on index page | unclear | account required | ECCV 2026; ODIN 2026 | source |
-| [Bits2Bites](https://ditto.ing.unimore.it/bits2bites) | 2025 | IOS | 200 paired upper/lower scans | Occlusion classes | not stated on index page | unclear | account required | ODIN 2025 | source |
+| [Bite2Text](https://ditto.ing.unimore.it/bite2text) | 2026 | IOS + photos + reports | 1,000 patients | Orthodontic report generation | CC BY-NC-SA 4.0 | no | account required | ECCV 2026; ODIN 2026 | source |
+| [Bits2Bites](https://ditto.ing.unimore.it/bits2bites) | 2025 | IOS | 200 paired upper/lower scans | Occlusion classes | CC BY-NC-SA 4.0 | no | account required | ODIN 2025 | source |
 | [Tooth Alignment (CLIK-Diffusion)](https://github.com/ShanghaiTech-IMPACT/CLIK-Diffusion) | 2025 | 3D tooth models | 1,955 validated sets | Tooth alignment | non-commercial academic use | no | application form | MedIA 2025 | source |
 | [Teeth3DS+](https://osf.io/xctdy/) | 2023 | IOS | 1,800 scans, 900 patients; 340 scans with landmarks | Per-vertex FDI labels, instances, 6 landmark classes | website is CC BY-SA 4.0; dataset licence to check on OSF | unclear | open (OSF) | arXiv 2210.06094 | source |
 | [3D-IOSSeg](https://github.com/MIVRC/Fast-TGCN-Pytorch-main) | 2024 | IOS | 440 scans (the review); 90 labelled per another paper *Counts disagree between sources.* | Tooth segmentation | not checked | unclear | – | Zhou et al. 2025 review, Table 1 | review |
@@ -87,7 +87,7 @@ Commercial use is given only when the licence was read; 'unclear' means check be
 
 | Dataset | Year | Modality | Size | Annotations / task | Licence | Commercial use | Access | Paper | Checked |
 |---|---|---|---|---|---|---|---|---|---|
-| [IOP-Compass](https://ditto.ing.unimore.it/iop-compass) | 2026 | Intraoral photos | 5,000 photos, 1,000 patients | View labels, tooth instance masks with FDI numbers | not stated on index page | unclear | account required | ODIN 2026 | source |
+| [IOP-Compass](https://ditto.ing.unimore.it/iop-compass) | 2026 | Intraoral photos | 5,000 photos, 1,000 patients | View labels, tooth instance masks with FDI numbers | CC BY-NC-SA 4.0 | no | account required | ODIN 2026 | source |
 | [AlphaDent](https://arxiv.org/abs/2507.22512) | 2025 | DSLR intraoral photos | 1,200+ images, 295 patients | Instance segmentation, pathology | 'open license' per the paper, name not read | unclear | – | arXiv 2507.22512 | source |
 | [Annotated intraoral caries dataset](https://www.nature.com/articles/s41597-025-05647-9) | 2025 | Intraoral photos | 6,313 images (review: Faizan Ahmed) *Match between the review row and this paper to confirm.* | Caries detection | not checked | unclear | – | Scientific Data 2025 | review |
 | FDTooth | 2025 | CBCT + intraoral photos | 241 cases | Fenestration and dehiscence detection | not checked | unclear | – | Zhou et al. 2025 review, Table 1 | review |
