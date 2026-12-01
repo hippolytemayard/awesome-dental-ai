@@ -8,6 +8,7 @@ sources:
   odin_challenges: https://odin2026.grand-challenge.org/
 search:
   date: 2026-12-01
+  coverage: Full main-conference index and satellite-event index screened by title.
   method: >
     Title screening of the full main-conference index (BibTeX list) and of the
     satellite-events index, with the keyword list below. Screening was done by
@@ -199,12 +200,12 @@ odin_workshop:
   - {id: ODIN_001, title: "Teeth2Point: A Two-Stage Dental CBCT ROI-to-Point Segmentation Framework", authors: [Shipra Jain, Niko Benjamin Huber, Qi Ma, Ender Konukoglu], modality: CBCT, task: Segmentation}
   - {id: ODIN_003, title: "Registration of 2D intraoral radiographs to 3D CBCT using modality-specific encoding", modality: Intraoral X-ray + CBCT, task: Registration}
   - {id: ODIN_004, title: "Comparing Pretraining Strategies for Intra-Oral Image Analysis Under Limited Annotation Budgets", modality: Intraoral images, task: Pretraining}
-  - {id: ODIN_005, title: "AI-Based Landmark Detection for Condylar Asymmetry Assessment in Patients with Juvenile Idiopathic Arthritis", modality: Panoramic, task: Landmarks}
+  - {id: ODIN_005, title: "AI-Based Landmark Detection for Condylar Asymmetry Assessment in Patients with Juvenile Idiopathic Arthritis", modality: Panoramic, task: Landmarks, scope: adjacent}
   - {id: ODIN_006, title: "Attention Voting for 3D Cephalometric Landmark Detection", modality: CBCT, task: Landmarks}
-  - {id: ODIN_007, title: "PAINT: Projection-Aware Implicit Neural Transformer for Soft-Tissue Surface Generation in Orthognathic Surgical Planning", modality: CT / surface, task: Generation}
+  - {id: ODIN_007, title: "PAINT: Projection-Aware Implicit Neural Transformer for Soft-Tissue Surface Generation in Orthognathic Surgical Planning", modality: CT / surface, task: Surgical planning, scope: adjacent}
   - {id: ODIN_010, title: "Automatic Cephalometric Landmark Localization on CBCT-Derived Digitally Reconstructed Radiographs for Skeletal Malocclusion Classification", modality: CBCT-derived DRR, task: Landmarks, arxiv: "https://arxiv.org/abs/2608.16535"}
   - {id: ODIN_016, title: "Diagnosis-Aware Multimodal Retrieval for Paired CBCT Scans and Clinical Notes", modality: CBCT + text, task: Retrieval}
-  - {id: ODIN_021, title: "From TMJ Localization to Detection of Osteoarthritic Features: An Anatomically Guided 3D Deep Learning Pipeline for Cone-Beam CT", modality: CBCT, task: Classification}
+  - {id: ODIN_021, title: "From TMJ Localization to Detection of Osteoarthritic Features: An Anatomically Guided 3D Deep Learning Pipeline for Cone-Beam CT", modality: CBCT, task: Classification, scope: adjacent}
   - {id: ODIN_022, title: "CI-MAS: Clinically Informed Restoration-Configuration Simulation for Dental CBCT Metal Artifact Reduction", modality: CBCT, task: Metal artifact reduction}
   - {id: ODIN_024, title: "A Public Dataset for Tooth Segmentation in Multi-View Intraoral Photographs", modality: Intraoral photos, task: Dataset / segmentation}
   - {id: ODIN_025, title: "Fluency Is Not Faithfulness: Diagnosing and Repairing Confabulation in LLM Report Generation on ToothFairy4 CBCT", modality: CBCT + text, task: Report generation}
@@ -235,11 +236,11 @@ odin_challenge_papers:
   - {id: ODIN_challenges_026, title: "MMLVM: Geometry-Aware Multimodal Language Modeling for Orthodontic Report Generation"}
 
 other_satellites:
-  - {id: MWM_001, title: "Inside the Preparation: Multimodal CBCT–Intraoral Scan Fusion for Dental Preparations", scope: core}
-  - {id: MLMI_065, title: "LEEWAY: Same Anatomy, Same Score, Different Verdict Using Paired Falsification Tests in Dental CBCT", scope: core}
-  - {id: MI4MedFM_015, title: "Self-Supervised Vision Transformers for CBCT-Based Detection of Temporomandibular Joint Osteoarthritis", scope: core}
-  - {id: EMA_023, title: "Unsupervised Adaptation of 3D CT Foundation Models for 3D CBCT Segmentation", scope: adjacent}
-  - {id: CLIP_002, title: "AI-Based Maxillofacial Workflows Automated in 3D Slicer: Cross-Modal Registration, VFACE Facial Analysis, and Predictive Surgical Planning", scope: adjacent}
+  - {id: MWM_001, title: "Inside the Preparation: Multimodal CBCT–Intraoral Scan Fusion for Dental Preparations", scope: core, modality: CBCT + IOS, task: Registration / fusion}
+  - {id: MLMI_065, title: "LEEWAY: Same Anatomy, Same Score, Different Verdict Using Paired Falsification Tests in Dental CBCT", scope: core, modality: CBCT, task: Evaluation}
+  - {id: MI4MedFM_015, title: "Self-Supervised Vision Transformers for CBCT-Based Detection of Temporomandibular Joint Osteoarthritis", scope: adjacent, modality: CBCT, task: Classification}
+  - {id: EMA_023, title: "Unsupervised Adaptation of 3D CT Foundation Models for 3D CBCT Segmentation", scope: adjacent, modality: CBCT, task: Segmentation}
+  - {id: CLIP_002, title: "AI-Based Maxillofacial Workflows Automated in 3D Slicer: Cross-Modal Registration, VFACE Facial Analysis, and Predictive Surgical Planning", scope: adjacent, modality: CBCT, task: Surgical planning}
 
 challenges:
   - name: "ToothFairy4 (ODIN 2026, Task 1)"

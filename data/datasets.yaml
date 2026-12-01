@@ -1,10 +1,10 @@
 search:
   date: '2026-12-01'
-  method: 'Two tiers. ''source'': the dataset''s own page, repository or paper was read (size, access, licence as stated there). ''review'': the row comes only from Table 1 of Zhou et al., ''Deep Learning in Dental Image Analysis: A Systematic Review of Datasets, Methodologies, and Emerging Challenges''
-    (arXiv 2510.20634), and still has to be opened.'
+  method: 'Each row says how it was checked. `source`: size, access and licence were read on the dataset page, repository or paper. `review`: the row comes from Table 1 of Zhou et al., ''Deep Learning in Dental Image Analysis: A Systematic Review of Datasets, Methodologies, and Emerging Challenges'' (arXiv
+    2510.20634), and the source page has not been opened yet.'
   not_read:
-  - 'PMC11633071 (review of public dental datasets): blocked by a browser check'
-  - 'Scientific Data pages for MMDental and the intraoral caries dataset: not reachable'
+  - the review of public dental datasets PMC11633071
+  - the Scientific Data pages of MMDental and the intraoral caries dataset
   - OSF and Kaggle licence fields
 datasets:
 - name: ToothFairy3

@@ -1,7 +1,7 @@
 search:
   date: '2026-12-01'
-  coverage_midl: 'MIDL 2020-2026: all seven PMLR volumes (v121, v143, v172, v227, v250, v301, v315) read in full by title. MIDL short papers (not in PMLR) not covered.'
-  coverage_other: 'Every other venue: NOT systematic. Entries come from two lab publication pages and web searches; expect many missing papers.'
+  coverage_midl: All seven PMLR volumes (v121, v143, v172, v227, v250, v301, v315) screened by title. Short papers are not covered.
+  coverage_other: Seed list built from research-group publication pages and searches. Not exhaustive.
 conferences:
 - venue: MIDL
   year: 2020

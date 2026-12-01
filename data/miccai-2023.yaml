@@ -4,7 +4,7 @@ sources:
   main_index: https://conferences.miccai.org/2023/papers/
 search:
   date: '2026-12-01'
-  coverage: 'Full title index screened twice (semantic pass + substring pass). The index gives titles and paper numbers only: authors are filled in where the paper page was opened.'
+  coverage: Full paper index screened by title. Authors are added where the paper page was opened.
   keywords:
   - tooth
   - teeth

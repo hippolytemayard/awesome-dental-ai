@@ -4,7 +4,7 @@ sources:
   main_index: https://papers.miccai.org/miccai-2024/
 search:
   date: '2026-12-01'
-  coverage: Full main-conference index screened by title (11 chunks). Authors and LNCS volume from the index BibTeX.
+  coverage: Full main-conference index screened by title. Workshop papers are not listed individually.
   keywords:
   - tooth
   - teeth

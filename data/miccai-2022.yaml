@@ -4,7 +4,7 @@ sources:
   main_index: https://conferences.miccai.org/2022/papers/
 search:
   date: '2026-12-01'
-  coverage: Full title index screened twice (semantic pass + substring pass). Authors and paper pages added for the core entries.
+  coverage: Full paper index screened by title. Authors and paper pages added for the dental entries.
   keywords:
   - tooth
   - teeth

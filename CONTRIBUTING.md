@@ -2,7 +2,7 @@
 
 Corrections and additions are welcome.
 
-1. Edit the relevant file in `data/` (one YAML file per edition or scope). Do not edit `README.md` or `editions/*.md`: they are generated.
+1. Edit the relevant file in `data/` (one YAML file per edition or scope). Do not edit `README.md`, `datasets.md`, `resources.md`, `METHODOLOGY.md`, `topics/` or `venues/`: they are generated.
 2. Run `pip install -r requirements.txt` then `python scripts/build.py`.
 3. Open a pull request with the source that supports the entry (paper page, proceedings index, dataset page).
 
@@ -14,6 +14,7 @@ Corrections and additions are welcome.
 - For datasets, report the licence as written on the source page. If it is not stated, write `not stated`.
 - If a field is uncertain, add the matching flag (`title_check`, `modality_check`, `scope_check`) instead of guessing.
 - `scope: core` is teeth and oral imaging. `scope: adjacent` is TMJ, maxillofacial surgery and craniofacial work.
+- `modality` and `task` decide the topic page and the task section of an entry (rules in `scripts/build.py`).
 
 ## Checking coverage
 

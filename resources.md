@@ -1,10 +1,10 @@
-# Models, challenges and groups
+# Models, challenges and research groups
 
-Seed lists. Datasets have their own page: [datasets](datasets.md).
+[Back to the index](README.md)
 
 ## Models and benchmarks
 
-| Name | What | Links |
+| Name | Description | Links |
 |---|---|---|
 | MMOral / OralGPT | Panoramic X-ray instruction dataset, benchmark and VLM (NeurIPS 2025 D&B) | [link](https://arxiv.org/abs/2509.09254) · [link](https://github.com/isjinghao/OralGPT) · [link](https://huggingface.co/OralGPT) |
 | OralGPT-Omni | Dental multimodal LLM across imaging types; TRACE-CoT reasoning dataset and MMOral-Uni benchmark | [link](https://arxiv.org/abs/2511.22055) |
@@ -16,7 +16,7 @@ Seed lists. Datasets have their own page: [datasets](datasets.md).
 | ToothSeg | CBCT tooth instance segmentation and numbering, code and models | [link](https://github.com/MIC-DKFZ/ToothSeg) |
 | CephViT | Cephalometric landmark model (ODIN 2026) | [link](https://arxiv.org/abs/2608.16535) |
 
-## Challenge reports
+## Challenges
 
 | Challenge | Links |
 |---|---|
@@ -25,7 +25,9 @@ Seed lists. Datasets have their own page: [datasets](datasets.md).
 | STS 2023 | [link](https://arxiv.org/abs/2407.13246) |
 | ODIN 2026 (ToothFairy4, Bite2Text) | [link](https://odin2026.grand-challenge.org/) · [link](https://zenodo.org/records/19727377) |
 
-## Research groups to follow
+Challenge papers of MICCAI 2026 are listed on the [MICCAI 2026 page](venues/miccai-2026.md#challenges).
+
+## Research groups
 
 | Group | Focus | Links |
 |---|---|---|
@@ -38,9 +40,9 @@ Seed lists. Datasets have their own page: [datasets](datasets.md).
 | Monash University (Zongyuan Ge) | Panoramic agents (OPGAgent) | – |
 | OralGPT authors (Jing Hao et al.) | Dental VLMs and benchmarks | [link](https://github.com/isjinghao) · [link](https://huggingface.co/OralGPT) |
 
-## Most frequent authors in the MICCAI 2024-2026 main-conference entries
+## Most frequent authors
 
-Counted from `data/miccai-*.yaml` (editions with full author lists only).
+MICCAI main-conference entries with full author lists (2024 to 2026).
 
 | Author | Papers |
 |---|---|
@@ -48,19 +50,19 @@ Counted from `data/miccai-*.yaml` (editions with full author lists only).
 | Dinggang Shen | 5 |
 | Tianshu Kuang | 4 |
 | Jaime Gateno | 4 |
-| Han Wu | 3 |
-| Lanzhuju Mei | 3 |
-| Sang-Heon Lim | 3 |
-| Won-Jin Yi | 3 |
-| Jungwook Lee | 3 |
-| Daeseung Kim | 3 |
-| Hannah H. Deng | 3 |
-| Michael A. K. Liebschner | 3 |
-| Pingkun Yan | 3 |
-| Guangshun Wei | 3 |
-| Shaojie Zhuang | 3 |
-| Yuanfeng Zhou | 3 |
 | SeungKwan Jo | 3 |
 | Minyoung Chung | 3 |
+| Lanzhuju Mei | 3 |
+| Han Wu | 3 |
+| Sang-Heon Lim | 3 |
+| Won-Jin Yi | 3 |
+| Shaojie Zhuang | 3 |
+| Guangshun Wei | 3 |
+| Yuanfeng Zhou | 3 |
+| Jungwook Lee | 3 |
+| Daeseung Kim | 3 |
+| Michael A. K. Liebschner | 3 |
+| Pingkun Yan | 3 |
+| Hannah H. Deng | 3 |
 
 † One field of this entry is inferred and not yet confirmed at the source.

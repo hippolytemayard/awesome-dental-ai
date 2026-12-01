@@ -4,7 +4,7 @@ sources:
   main_index: https://miccai2021.org/openaccess/paperlinks/
 search:
   date: '2026-12-01'
-  coverage: 'Full title index (531 papers) screened twice (semantic pass + substring pass). Titles and paper IDs only: authors and LNCS volume still to add.'
+  coverage: Full paper index (531 papers) screened by title. Authors not yet added.
   keywords:
   - tooth
   - teeth
