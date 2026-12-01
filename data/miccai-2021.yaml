@@ -1,0 +1,77 @@
+edition: MICCAI 2021
+location: Strasbourg, France (virtual)
+sources:
+  main_index: https://miccai2021.org/openaccess/paperlinks/
+search:
+  date: '2026-12-01'
+  coverage: 'Full title index (531 papers) screened twice (semantic pass + substring pass). Titles and paper IDs only: authors and LNCS volume still to add.'
+  keywords:
+  - tooth
+  - teeth
+  - dental
+  - dentition
+  - CBCT
+  - cone-beam
+  - panoramic
+  - OPG
+  - intraoral
+  - IOS
+  - cephalometric
+  - mandible
+  - jaw
+  - TMJ
+  - caries
+  - periodontal
+  - periapical
+  - orthodontic
+  - gingiva
+  - oral
+  - maxillofacial
+  - craniofacial
+  - orthognathic
+  - root canal
+  - pulp
+  - crown
+  - occlusion
+  - alveolar
+  - implant
+  - facial
+  - skull
+main_conference:
+- title: A Location Constrained Dual-branch Network for Reliable Diagnosis of Jaw Tumors and Cysts
+  modality: Panoramic
+  task: Classification
+  scope: core
+  number: Paper0461
+  modality_check: true
+- title: 'DLLNet: An Attention-based Deep Learning Method for Dental Landmark Localization on High-Resolution 3D Digital Dental Models'
+  modality: IOS
+  task: Landmarks
+  scope: core
+  number: Paper0733
+- title: 'DeepOPG: Improving Orthopantomogram Finding Summarization with Weak Supervision'
+  modality: Panoramic
+  task: Detection / reporting
+  scope: core
+  number: Paper1128
+- title: A self-supervised deep framework for reference bony shape estimation in orthognathic surgical planning
+  modality: CT / surface
+  task: Surgical planning
+  scope: adjacent
+  number: Paper0731
+- title: Deep Simulation of Facial Appearance Changes Following Craniomaxillofacial Bony Movements in Orthognathic Surgical Planning
+  modality: CT / surface
+  task: Surgical simulation
+  scope: adjacent
+  number: Paper0264
+- title: Spectral Embedding Approximation and Descriptor Learning for Craniofacial Volumetric Image Correspondence
+  modality: CBCT
+  task: Correspondence
+  scope: adjacent
+  number: Paper1738
+  modality_check: true
+excluded_keyword_only:
+- 'One-Shot Medical Landmark Detection (may use a cephalometric benchmark: to check)'
+- 'You Only Learn Once: Universal Anatomical Landmark Detection (same)'
+- 'Projection-wise Disentangling for Fair and Interpretable Representation Learning: Application to 3D Facial Shape Analysis'
+satellites_and_challenges: []

@@ -1,0 +1,79 @@
+edition: MICCAI 2022
+location: Singapore
+sources:
+  main_index: https://conferences.miccai.org/2022/papers/
+search:
+  date: '2026-12-01'
+  coverage: 'Full title index screened twice (semantic pass + substring pass). Titles and paper numbers only: authors and LNCS volume still to add.'
+  keywords:
+  - tooth
+  - teeth
+  - dental
+  - dentition
+  - CBCT
+  - cone-beam
+  - panoramic
+  - OPG
+  - intraoral
+  - IOS
+  - cephalometric
+  - mandible
+  - jaw
+  - TMJ
+  - caries
+  - periodontal
+  - periapical
+  - orthodontic
+  - gingiva
+  - oral
+  - maxillofacial
+  - craniofacial
+  - orthognathic
+  - root canal
+  - pulp
+  - crown
+  - occlusion
+  - alveolar
+  - implant
+  - facial
+  - skull
+main_conference:
+- title: 'CephalFormer: Incorporating Global Structure Constraint into Visual Features for General Cephalometric Landmark Detection'
+  modality: Lateral cephalogram / CBCT
+  task: Landmarks
+  scope: core
+  number: 086
+  modality_check: true
+- title: Curvature-enhanced Implicit Function Network for High-quality Tooth Model Generation from CBCT Images
+  modality: CBCT
+  task: Reconstruction
+  scope: core
+  number: '119'
+- title: 'DentalPointNet: Landmark Localization on High-Resolution 3D Digital Dental Models'
+  modality: IOS
+  task: Landmarks
+  scope: core
+  number: '150'
+- title: Multi-task video enhancement for dental interventions
+  modality: Intraoral video
+  task: Enhancement
+  scope: core
+  number: '345'
+- title: Deep Learning-based Facial Appearance Simulation Driven by Surgically Planned Craniomaxillofacial Bony Movement
+  modality: CT / surface
+  task: Surgical simulation
+  scope: adjacent
+  number: '132'
+- title: 'Graph convolutional network with probabilistic spatial regression: application to craniofacial landmark detection from 3D photogrammetry'
+  modality: 3D photogrammetry
+  task: Landmarks
+  scope: adjacent
+  number: '236'
+excluded_keyword_only:
+- 'NAF: Neural Attenuation Fields for Sparse-View CBCT Reconstruction'
+- Supervised Contrastive Learning to Classify Paranasal Anomalies in the Maxillary Sinus
+- Learning with Context Encoding for Single-Stage Cranial Bone Labeling and Landmark Localization
+satellites_and_challenges:
+- name: 3DTeethSeg'22 challenge
+  detail: from memory, not checked against a source
+  verified: false

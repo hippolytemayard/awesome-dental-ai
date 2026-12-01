@@ -1,0 +1,293 @@
+edition: MICCAI 2025
+location: Daejeon, South Korea
+sources:
+  main_index: https://papers.miccai.org/miccai-2025/
+search:
+  date: '2026-12-01'
+  coverage: Full main-conference index screened by title (13 chunks). Authors and LNCS volume from the index BibTeX. Satellite papers not listed individually.
+  keywords:
+  - tooth
+  - teeth
+  - dental
+  - dentition
+  - CBCT
+  - cone-beam
+  - panoramic
+  - OPG
+  - intraoral
+  - IOS
+  - cephalometric
+  - mandible
+  - jaw
+  - TMJ
+  - caries
+  - periodontal
+  - periapical
+  - orthodontic
+  - gingiva
+  - oral
+  - maxillofacial
+  - craniofacial
+  - orthognathic
+  - root canal
+  - pulp
+  - crown
+  - occlusion
+  - alveolar
+  - implant
+  - facial
+  - skull
+main_conference:
+- title: 3D Dynamic Prediction of Missing Teeth in Diverse Patterns via Centroid-prompted Diffusion Model
+  modality: IOS / 3D teeth
+  task: Generation
+  scope: core
+  authors:
+  - Zongrui Ji
+  - Na Li
+  - Peng Xue
+  - Yi Dong
+  - Lei Ma
+  lncs: 15968
+- title: Adapting Foundation Model for Dental Caries Detection with Dual-View Co-Training
+  modality: Panoramic + intraoral X-ray
+  task: Detection
+  scope: core
+  authors:
+  - Tao Luo
+  - Han Wu
+  - Tong Yang
+  - Dinggang Shen
+  - Zhiming Cui
+  lncs: 15975
+  modality_check: true
+- title: 'Contour Makes It Stronger: Cross-Domain Cephalometric Landmark Detection Based on Contour Priors'
+  modality: Lateral cephalogram
+  task: Landmarks
+  scope: core
+  authors:
+  - Xinyue Liang
+  - Runnan Chen
+  - Guangshun Wei
+  - Shaojie Zhuang
+  - Yuanfeng Zhou
+  lncs: 15966
+- title: 'DentEval: Fine-tuning-Free Expert-Aligned Assessment in Dental Education via LLM Agents'
+  modality: Dental education
+  task: LLM agents
+  scope: core
+  authors:
+  - Xinyu Deng
+  - Vesna Miletic
+  - Elvis Trinh
+  - Jinlong Gao
+  - Chang Xu
+  - Daochang Liu
+  lncs: 15964
+- title: 'DuoDent: Tooth Generation using Dual-Stream Diffusion with Normal Consistency'
+  modality: IOS / 3D teeth
+  task: Generation
+  scope: core
+  authors:
+  - Doeyoung Kwon
+  - Seongjun Kim
+  - In-Seok Song
+  - Seung Jun Baek
+  lncs: 15975
+- title: End-to-End 3D Tooth Landmark Detection with Fuzzy Tooth Localization
+  modality: IOS
+  task: Landmarks
+  scope: core
+  authors:
+  - Kaibo Shi
+  - Hairong Jin
+  - Youyi Zheng
+  lncs: 15967
+- title: Geometric-Guided Few-Shot Dental Landmark Detection with Human-Centric Foundation Model
+  modality: Intraoral photos
+  task: Landmarks
+  scope: core
+  authors:
+  - Anbang Wang
+  - Marawan Elbatel
+  - Keyuan Liu
+  - Lizhuo Lin
+  - Meng Lan
+  - Yanqi Yang
+  - Xiaomeng Li
+  lncs: 15964
+  modality_check: true
+- title: 'GEPAR3D: Geometry Prior-Assisted Learning for 3D Tooth Segmentation'
+  modality: CBCT
+  task: Segmentation
+  scope: core
+  authors:
+  - Tomasz Szczepański
+  - Szymon Płotka
+  - Michal K. Grzeszczyk
+  - Arleta Adamowicz
+  - Piotr Fudalej
+  - Przemysław Korzeniowski
+  - Tomasz Trzciński
+  - Arkadiusz Sitek
+  lncs: 15961
+- title: 'ITMatch: Arch-Guided Semi-Supervised Tooth Arrangement via Iterative Confidence Evaluation'
+  modality: IOS
+  task: Tooth alignment
+  scope: core
+  authors:
+  - Chengyuan Wang
+  - Zhihui He
+  - Li Chen
+  - Shidong Yang
+  - Guiyu Sun
+  - Fan Duan
+  - Shuo Wang
+  - Yanheng Zhou
+  lncs: 15967
+- title: 'OralSAM: One-shot Segmentation for Intraoral Ultrasound Videos with Adaptive Feature Correlation and Self-prompting Strategy'
+  modality: Intraoral ultrasound
+  task: Segmentation
+  scope: core
+  authors:
+  - Logiraj Kumaralingam
+  - Anparasy Sivaanpu
+  - Manh-Hai Hoang
+  - Javaneh Alavi
+  - Kim-Cuong T. Nguyen
+  - Kumaradevan Punithakumar
+  - Edmond H. M. Lou
+  - Paul Major
+  - Lawrence H. Le
+  lncs: 15966
+- title: 'PerioDet: Large-Scale Panoramic Radiograph Benchmark for Clinical-Oriented Apical Periodontitis Detection'
+  modality: Panoramic
+  task: Detection / dataset
+  scope: core
+  authors:
+  - Xiaocheng Fang
+  - Jieyi Cai
+  - Huanyu Liu
+  - Chengju Zhou
+  - Minhua Lu
+  - Bingzhi Chen
+  lncs: 15975
+- title: 'PolarDETR: Enhancing Interpretability in Multi-modal Methods for Jawbone Lesion Detection in CBCT'
+  modality: CBCT
+  task: Detection
+  scope: core
+  authors:
+  - Yuxuan Yang
+  - Chen Zhong
+  - Xinyue Zhang
+  - Ruohan Ma
+  - Gang Li
+  - Yong Guo
+  - Jupeng Li
+  lncs: 15960
+- title: 'PRAD: Periapical Radiograph Analysis Dataset and Benchmark Model Development'
+  modality: Periapical X-ray
+  task: Dataset / segmentation
+  scope: core
+  authors:
+  - Zhenhuan Zhou
+  - Yuchen Zhang
+  - Ruihong Xu
+  - Xuansen Zhao
+  - Tao Li
+  lncs: 15972
+- title: 'STEAM: Self-supervised TEeth Analysis and Modeling for Point Cloud Segmentation'
+  modality: IOS
+  task: Segmentation
+  scope: core
+  authors:
+  - Yifan Liu
+  - Chen Yang
+  - Weihao Yu
+  - Xinyu Liu
+  - Hui Chen
+  - Max Q.-H. Meng
+  - Yixuan Yuan
+  lncs: 15968
+- title: 'Towards Automated Pediatric Dental Development Staging: A Dataset and Model'
+  modality: Panoramic
+  task: Staging / dataset
+  scope: core
+  authors:
+  - Peng Wang
+  - Along He
+  - Anli Wang
+  - Zhenhuan Zhou
+  - Xiaohang Guan
+  - Tao Li
+  lncs: 15972
+  modality_check: true
+- title: 'VBCD: A Voxel-Based Framework for Personalized Dental Crown Design'
+  modality: IOS
+  task: Crown generation
+  scope: core
+  authors:
+  - Linda Wei
+  - Chang Liu
+  - Wenran Zhang
+  - Zengji Zhang
+  - Shaoting Zhang
+  - Hongsheng Li
+  lncs: 15967
+- title: Facial Appearance Prediction with Conditional Multi-scale Autoregressive Modeling for Orthognathic Surgical Planning
+  modality: CT / surface
+  task: Surgical planning
+  scope: adjacent
+  authors:
+  - Jungwook Lee
+  - Xuanang Xu
+  - Daeseung Kim
+  - Tianshu Kuang
+  - Hannah H. Deng
+  - Xinrui Song
+  - Yasmine Soubra
+  - Rohan Dharia
+  - Michael A. K. Liebschner
+  - Jaime Gateno
+  - Pingkun Yan
+  lncs: 15969
+- title: 'OsteoOpt: A Bayesian Optimization Framework for Enhancing Bone Union Likelihood in Mandibular Reconstruction Surgery'
+  modality: CT / biomechanics
+  task: Surgical planning
+  scope: adjacent
+  authors:
+  - Hamidreza Aftabi
+  - John E. Lloyd
+  - Amanda Ding
+  - Benedikt Sagl
+  - Eitan Prisman
+  - Antony Hodgson
+  - Sidney Fels
+  lncs: 15962
+- title: Multi-Linear 3D Craniofacial Infant Shape Model
+  modality: 3D surface
+  task: Shape model
+  scope: adjacent
+  authors:
+  - Till N. Schnabel
+  - Yoriko Lill
+  - Benito K. Benitez
+  - Gaspard Krief
+  - Sebastián Tapia Corón
+  - Friederike Prüfer
+  - Philipp Metzler
+  - Andreas A. Mueller
+  - Markus Gross
+  - Barbara Solenthaler
+  lncs: 15969
+excluded_keyword_only:
+- 'Semi-Supervised Deformation-Free Image-to-Image Translation for Realistic CT Synthesis from CBCT (anatomy not stated in title: to check)'
+- Anatomy-Conserving Unpaired CBCT-to-CT Translation via Schrödinger Bridge
+- 'Diffusing Boundaries: CBCT-to-CT Translation with Extended Field of View'
+- 'DIGS: Dynamic CBCT Reconstruction using Deformation-Informed 4D Gaussian Splatting and a Low-Rank Free-Form Deformation Model'
+- Cross-Modality Supervised Prostate Segmentation on CBCT for Adaptive Radiotherapy
+- Hard Sample Mining-based Tongue Diagnosis for Fatty Liver Disease Severity Classification
+satellites_and_challenges:
+- name: ODIN 2025 workshop + ToothFairy3 + STSR 2025 challenges
+  detail: 'LNCS 16473: 9 workshop papers, 6 ToothFairy3 papers, 5 STSR papers'
+  verified: true

@@ -1,0 +1,261 @@
+edition: MICCAI 2026
+location: Strasbourg, France
+dates: 2026-09-27 / 2026-10-01
+sources:
+  main_index: https://papers.miccai.org/miccai-2026/
+  satellite_index: https://papers.miccai.org/miccai-2026-sat/categories/
+  odin_workshop: https://odin-workshops.org/2026/
+  odin_challenges: https://odin2026.grand-challenge.org/
+search:
+  date: 2026-12-01
+  method: >
+    Title screening of the full main-conference index (BibTeX list) and of the
+    satellite-events index, with the keyword list below. Screening was done by
+    reading the index in chunks, not by a deterministic text search: run
+    scripts/sweep_miccai.py to confirm completeness.
+  keywords: [tooth, teeth, dental, dentition, CBCT, cone-beam, panoramic, OPG,
+    intraoral, IOS, cephalometric, mandible, mandibular, jaw, TMJ,
+    temporomandibular, caries, periodontal, periapical, orthodontic, gingiva,
+    oral, maxillofacial, craniofacial, orthognathic, root canal, pulp, crown,
+    occlusion, FDI, alveolar, endodontic]
+
+main_conference:
+  # scope: core = teeth / oral imaging ; adjacent = TMJ, maxillofacial surgery
+  - title: "ToothFairy3: Scaling CBCT Maxillofacial Segmentation to 77 Classes with U-Mamba2"
+    authors: [Luca Lumetti, Zhi Qin Tan, Lorenzo Borghi, Niels van Nistelrooij, Gabriele Rosati, Owen Addison, Yunpeng Li, Shankeeth Vinayahalingam, Costantino Grana, Federico Bolelli]
+    lncs: 16883
+    modality: CBCT
+    task: Segmentation
+    scope: core
+    links:
+      record: https://iris.unimore.it/handle/11380/1405369
+      code_related: https://github.com/zhiqin1998/UMamba2
+    data: "New public dataset (532 labelled volumes released, 50 held out)"
+  - title: "Robust Tooth Segmentation Under Orthodontic CBCT: A Metal Artifact-Aware Approach"
+    authors: [SeungKwan Jo, Jeonglok Park, So Hyun Kim, Minyoung Chung]
+    lncs: 16883
+    modality: CBCT
+    task: Segmentation
+    scope: core
+  - title: "Cross-Surface Representation Learning for Accurate Gingiva Prediction in CBCT"
+    authors: [Lanzhuju Mei, Yuan Li, Han Wu, Wen Gu, Chong Wang, Maurizio Tonetti, Zhiming Cui, Dinggang Shen]
+    lncs: 16889
+    modality: CBCT
+    task: Surface prediction
+    scope: core
+  - title: "Diff-SABR: Diffusion-Based Symmetry-Aware Reconstruction of Alveolar Bone Defects from CBCT"
+    authors: [Ho Yoon Choi, Ji Yong Han, Sang-Heon Lim, Sujeong Kim, Hyunbin Yun, Mobin Ahmadi, Sungho Oh, Taeyeon Lee, Jeong Joon Han, Won-Jin Yi]
+    lncs: 16889
+    modality: CBCT
+    task: Generation / reconstruction
+    scope: core
+  - title: "Ontology-Grounded Structured Prediction for Dental CBCT Reporting"
+    authors: [Luca Lumetti, Mattia Di Bartolomeo, Arrigo Pellacani, Alexandre Anesi, Costantino Grana, Federico Bolelli]
+    lncs: 16878
+    modality: CBCT
+    task: Structured reporting
+    scope: core
+    links:
+      record: https://iris.unimore.it/handle/11380/1411068
+      code: https://github.com/AImageLab-zip/CBCT-Report
+    data: "New public dataset (893 reports on 529 ToothFairy3 volumes, ontology)"
+  - title: "DentMamba: An Anatomy-Aware Global-Local Hybrid Network for Large-Scale Multi-class Dental Disease Detection"
+    authors: [Kang Zhang, Shaojie Zhuang, Guangshun Wei, Yuanfeng Zhou]
+    lncs: 16885
+    modality: Panoramic
+    task: Detection
+    scope: core
+  - title: "OPGAgent: An Agent for Auditable Dental Panoramic X-ray Interpretation"
+    authors: [Zhaolin Yu, Litao Yang, Ben Babicka, Ming Hu, Jing Hao, Anthony Huang, James Huang, Yueming Jin, Jiasong Wu, Zongyuan Ge]
+    lncs: 16879
+    modality: Panoramic
+    task: Agent / VLM reporting
+    scope: core
+    links:
+      arxiv: https://arxiv.org/abs/2603.00462
+    data: "Introduces OPG-Bench (availability not checked)"
+  - title: "Cervical Vertebral Maturation Staging from a Continuous Perspective"
+    authors: [Kush Mahajan, Dhruv Gupta, Gagneet Singh, Vinay Soni, Manojkumar Jaiswal, Sukrit Gupta]
+    lncs: 16887
+    modality: Lateral cephalogram
+    task: Classification / staging
+    scope: core
+  - title: "OrthoFlow: Decoupled Landmark Prediction and Image Synthesis for Orthodontic Treatment Outcome Visualization"
+    authors: [Leyuan Wang, Yulong Dou, Jiancheng Yang, Guangying Song, Zhiming Cui]
+    lncs: 16890
+    modality: Lateral cephalogram
+    task: Generation
+    scope: core
+  - title: "IOSVLM: A 3D Vision-Language Model for Unified Dental Diagnosis from Intraoral Scans"
+    authors: [Huimin Xiong, Zijie Meng, Tianxiang Hu, Chenyi Zhou, Yang Feng, Zuozhu Liu]
+    lncs: 16879
+    modality: IOS
+    task: VLM diagnosis
+    scope: core
+    links:
+      arxiv: https://arxiv.org/abs/2603.16781
+    data: "Introduces IOSVQA (availability not checked)"
+  - title: "TSegAgent: Zero-Shot Tooth Segmentation via Geometry-Aware Vision-Language Agents"
+    authors: [Shaojie Zhuang, Lu Yin, Guangshun Wei, Yunpeng Li, Xilu Wang, Yuanfeng Zhou]
+    lncs: 16879
+    modality: IOS
+    task: Segmentation / agent
+    scope: core
+    links:
+      arxiv: https://arxiv.org/abs/2603.19684
+  - title: "SS-IoSR: Self-supervised Intraoral Scans Repair"
+    authors: [Manel Farhat, Achraf Ben-Hamadou, Ahmed Rekik, Ons Abida, Oussama Smaoui]
+    lncs: 16880
+    modality: IOS
+    task: Surface repair
+    scope: core
+  - title: "OrthoMorphNet: Alignment-Guided Hierarchical Morphological Synthesis of Post-orthodontic Dentition and Gingiva"
+    authors: [Ji Yong Han, Woncheol Shin, Su Yang, Sujeong Kim, Hyunbin Yun, Sang-Heon Lim, Ho Yoon Choi, Mobin Ahmadi, Jun-Min Kim, Sang-Jeong Lee, Won-Jin Yi]
+    lncs: 16889
+    modality: IOS
+    task: Orthodontic outcome generation
+    scope: core
+  - title: "Dual-Stage Course-to-Fine Tooth Alignment Framework with Decoupled Position, Orientation and Shape Features"
+    authors: [Xiaoxian Jin, Yichi Wu, Hongkai Wang]
+    lncs: 16889
+    modality: IOS
+    task: Tooth alignment
+    scope: core
+  - title: "Tooth Alignment via Virtual Trajectories with Clinical Constraints"
+    authors: [SeungKwan Jo, Taejin Moon, So Hyun Kim, Hyensoo Jang, Minyoung Chung]
+    lncs: 16889
+    modality: IOS
+    task: Tooth alignment
+    scope: core
+  - title: "CrownFusion: 3D Dental Crown Generation Using Geometry Images and Latent Diffusion"
+    authors: [Johan Ziruo Ye, Xingguang Yan, Søren Hauberg, Angel X. Chang, Hao Zhang, Peter Lempel Søndergaard]
+    lncs: 16889
+    modality: IOS
+    task: Crown generation
+    scope: core
+  - title: "From Geometry to Clinic: A Physics-Aware Evaluation Framework and Benchmark for Automated Dental Crown Design"
+    authors: [Jiamin Wu, Wendong Huang, Jiaying Gu, Jing Hao, Yuanfei Fu, Yilei Wang, Peichao Lai, James Kit Hon Tsoi]
+    lncs: 16893
+    modality: Crown meshes
+    task: Benchmark / evaluation
+    scope: core
+  - title: "DentalPSAM: Lifting SAM to Dental Plaque Segmentation with Hybrid 2D-3D Knowledge Fusion"
+    authors: [Haoning Jiang, Rachel Melissa Fok, Xiangcheng Zhang, Ruitong Sun, Jonathan Hok Kan Yeung, Ke Deng, Liangqiong Qu]
+    lncs: 16883
+    modality: IOS (textured)
+    task: Segmentation
+    scope: core
+  - title: "ARCH-Net: Aligned 3D Teeth Reconstruction via Counterfactual-Enhanced Hierarchical Framework"
+    authors: [Qingxin Deng, Landu Jiang, Yuzheng Yan, Wuman Luo, Dian Zhang]
+    lncs: 16889
+    modality: Intraoral photos
+    task: 3D reconstruction
+    scope: core
+  - title: "Towards the Digital Dental Models: High-Fidelity CBCT-to-IOS Fusion via Anatomy-Aware Geometric Transformers"
+    authors: [Hanqing Zhou, Xiner Ning, Chunxia Ren, Hong Su, Li Xiao]
+    lncs: 16889
+    modality: CBCT + IOS
+    task: Registration / fusion
+    scope: core
+  - title: "Keypoint Correspondence Learning for CBCT–IOS Registration"
+    authors: [Jeonglok Park, SeungKwan Jo, Jonghoon An, Minyoung Chung]
+    lncs: 16889
+    modality: CBCT + IOS
+    task: Registration / fusion
+    scope: core
+  - title: "Anatomically Consistent TMJ Disc Segmentation via Semantic Anchoring and Clinical Priors"
+    authors: [Dayun Ju, Chanyoung Kim, Sunyoung Jung, Hyo-Jung Jung, Chena Lee, Younjung Park, Seong Jae Hwang]
+    lncs: 16883
+    modality: TMJ MRI
+    task: Segmentation
+    scope: adjacent
+  - title: "PoCoLT: Position-Aware Cross-Modal Learning with LLM-Decoupled Hierarchical Reports for TMD Diagnosis"
+    authors: [Xinyi Zeng, Hao Li, Pinxian Zeng, Xuwei Luo, Jize Han, Shuai Tan, Yan Wang]
+    lncs: 16885
+    modality: TMJ MRI
+    task: Diagnosis
+    scope: adjacent
+  - title: "PINNOCHIO: Physics-Informed Neural Network for Coupled Hyperelastic Interface-Volume Simulation in Orthognathic Surgery"
+    authors: [Jungwook Lee, Daeseung Kim, Kevin Gu, Zhangfeng Hu, Tianshu Kuang, Finn Hopeman, Michael A. K. Liebschner, Jaime Gateno, Pingkun Yan]
+    lncs: 16893
+    modality: CT + mesh
+    task: Surgical simulation
+    scope: adjacent
+  - title: "OsteoFlow: Lyapunov-Guided Flow Distillation for Predicting Bone Remodeling after Mandibular Reconstruction"
+    authors: [Hamidreza Aftabi, Faye Yu, Brooke Switzer, Zachary Fishman, Eitan Prisman, Antony Hodgson, Cari M. Whyne, Sidney Fels, Michael Hardisty]
+    lncs: 16889
+    modality: CT
+    task: Outcome prediction
+    scope: adjacent
+
+excluded_keyword_only:
+  - "Co-MoCo: Collaborative Learning Enabled Motion Compensation for Weight-Bearing CBCT"
+  - "TCCT: Trajectory-Conditioned CBCT Reconstruction for Sinusoidal Non-circular Orbits with a Fourier Neural Operator"
+  - "PhyRadGS: Physics-Aware Radiative Gaussian Splatting for Fly-Scanning CBCT Reconstruction"
+  - "Robotic Ultrasound Makes CBCT Alive"
+  - "TriFlow: Triplane Latent Conditional Flow Matching for Efficient 3D Skull Shape Completion"
+
+odin_workshop:
+  - {id: ODIN_001, title: "Teeth2Point: A Two-Stage Dental CBCT ROI-to-Point Segmentation Framework", authors: [Shipra Jain, Niko Benjamin Huber, Qi Ma, Ender Konukoglu], modality: CBCT, task: Segmentation}
+  - {id: ODIN_003, title: "Registration of 2D intraoral radiographs to 3D CBCT using modality-specific encoding", modality: Intraoral X-ray + CBCT, task: Registration}
+  - {id: ODIN_004, title: "Comparing Pretraining Strategies for Intra-Oral Image Analysis Under Limited Annotation Budgets", modality: Intraoral images, task: Pretraining}
+  - {id: ODIN_005, title: "AI-Based Landmark Detection for Condylar Asymmetry Assessment in Patients with Juvenile Idiopathic Arthritis", modality: Panoramic, task: Landmarks}
+  - {id: ODIN_006, title: "Attention Voting for 3D Cephalometric Landmark Detection", modality: CBCT, task: Landmarks}
+  - {id: ODIN_007, title: "PAINT: Projection-Aware Implicit Neural Transformer for Soft-Tissue Surface Generation in Orthognathic Surgical Planning", modality: CT / surface, task: Generation}
+  - {id: ODIN_010, title: "Automatic Cephalometric Landmark Localization on CBCT-Derived Digitally Reconstructed Radiographs for Skeletal Malocclusion Classification", modality: CBCT-derived DRR, task: Landmarks, arxiv: "https://arxiv.org/abs/2608.16535"}
+  - {id: ODIN_016, title: "Diagnosis-Aware Multimodal Retrieval for Paired CBCT Scans and Clinical Notes", modality: CBCT + text, task: Retrieval}
+  - {id: ODIN_021, title: "From TMJ Localization to Detection of Osteoarthritic Features: An Anatomically Guided 3D Deep Learning Pipeline for Cone-Beam CT", modality: CBCT, task: Classification}
+  - {id: ODIN_022, title: "CI-MAS: Clinically Informed Restoration-Configuration Simulation for Dental CBCT Metal Artifact Reduction", modality: CBCT, task: Metal artifact reduction}
+  - {id: ODIN_024, title: "A Public Dataset for Tooth Segmentation in Multi-View Intraoral Photographs", modality: Intraoral photos, task: Dataset / segmentation}
+  - {id: ODIN_025, title: "Fluency Is Not Faithfulness: Diagnosing and Repairing Confabulation in LLM Report Generation on ToothFairy4 CBCT", modality: CBCT + text, task: Report generation}
+  - {id: ODIN_028, title: "Anatomy-Constrained Duplication Loss for Tooth Detection in Panoramic Radiographs", modality: Panoramic, task: Detection}
+  - {id: ODIN_030, title: "Automated Dental Arch Curve Detection from CBCT: A Geometric and Learning-Based Platform", modality: CBCT, task: Arch curve detection}
+
+odin_challenge_papers:
+  - {id: ODIN_challenges_001, title: "Registration Teaches Registration: Transform-Derived Crown Guidance for Semi-Supervised CBCT–IOS Alignment"}
+  - {id: ODIN_challenges_002, title: "Geometry-Guided Identity Correction for Semi-Supervised CBCT Tooth and Root-Canal Segmentation"}
+  - {id: ODIN_challenges_003, title: "Handedness-Aware Cross-Attention SVD for Multimodal Dental Registration"}
+  - {id: ODIN_challenges_004, title: "Landmark-Guided Coarse-to-Fine Registration of Intraoral Scans and Cone-Beam CT"}
+  - {id: ODIN_challenges_006, title: "DentSAFER: Action-Aware Field Retrieval for Structured Dental CBCT Reporting"}
+  - {id: ODIN_challenges_007, title: "Clinically Guided Rendering for Orthodontic Report Generation"}
+  - {id: ODIN_challenges_008, title: "Seeing the Bite: Learned Cross-Arch Occlusion Grounding for Orthodontic Report Generation from Intraoral Scans and Photographs"}
+  - {id: ODIN_challenges_009, title: "GQ-TSR: Guarded Query Teacher–Student Retrieval for CBCT-to-Clinical Record Prediction"}
+  - {id: ODIN_challenges_012, title: "Resource-Aware Retrieval Baselines for CBCT-to-Report Generation in ToothFairy4"}
+  - {id: ODIN_challenges_013, title: "Semi-Supervised Dental CBCT Report Generation via Entity-Aware Dual-Space Retrieval"}
+  - {id: ODIN_challenges_016, title: "CBCT Tooth and Pulp Segmentation via Watershed Fusion and Lightweight Dual-Branch nnU-Net"}
+  - {id: ODIN_challenges_017, title: "Entity-Constrained CBCT Retrieval for Low-Resource Dental Record Completion", arxiv: "https://arxiv.org/abs/2608.21913"}
+  - {id: ODIN_challenges_018, title: "CPMT: Cross-Plane Masked Prototype-Gated Mean Teacher for CBCT-to-Clinical Record Prediction"}
+  - {id: ODIN_challenges_019, title: "Medication-Safe Dual-Encoder Retrieval for Structured Dental Report Prediction from CBCT"}
+  - {id: ODIN_challenges_020, title: "Coordinate-Aware Point Cloud Registration for Crown-to-Root Alignment in CBCT and Intraoral Scans"}
+  - {id: ODIN_challenges_021, title: "Segmentation-Guided 3D Dental ROI Transformer for Structured Clinical Report Generation from CBCT"}
+  - {id: ODIN_challenges_022, title: "Global-to-Local Tooth and Pulp Instance Segmentation in Dental CBCT"}
+  - {id: ODIN_challenges_023, title: "RGBite: Vision-Language Report Generation for the ODIN 2026 Challenge"}
+  - {id: ODIN_challenges_024, title: "From Voxels to Views to Reports: A Segmentation-Guided VLM Pipeline for CBCT Report Generation"}
+  - {id: ODIN_challenges_025, title: "OrthoScribe: Training-Free Multimodal Orthodontic Report Generation via Photographic Retrieval and 3D Geometry Correction"}
+  - {id: ODIN_challenges_026, title: "MMLVM: Geometry-Aware Multimodal Language Modeling for Orthodontic Report Generation"}
+
+other_satellites:
+  - {id: MWM_001, title: "Inside the Preparation: Multimodal CBCT–Intraoral Scan Fusion for Dental Preparations", scope: core}
+  - {id: MLMI_065, title: "LEEWAY: Same Anatomy, Same Score, Different Verdict Using Paired Falsification Tests in Dental CBCT", scope: core}
+  - {id: MI4MedFM_015, title: "Self-Supervised Vision Transformers for CBCT-Based Detection of Temporomandibular Joint Osteoarthritis", scope: core}
+  - {id: EMA_023, title: "Unsupervised Adaptation of 3D CT Foundation Models for 3D CBCT Segmentation", scope: adjacent}
+  - {id: CLIP_002, title: "AI-Based Maxillofacial Workflows Automated in 3D Slicer: Cross-Modal Registration, VFACE Facial Analysis, and Predictive Surgical Planning", scope: adjacent}
+
+challenges:
+  - name: "ToothFairy4 (ODIN 2026, Task 1)"
+    task: "CBCT volume in, maxillofacial / surgical report out"
+    url: https://odin2026.grand-challenge.org/
+    data: https://ditto.ing.unimore.it/
+  - name: "Bite2Text (ODIN 2026, Task 2)"
+    task: "Intraoral scans + intraoral photographs in, orthodontic report out"
+    url: https://odin2026.grand-challenge.org/
+    data: https://ditto.ing.unimore.it/
+  - name: "STS 2026"
+    task: "Semi-supervised CBCT tooth / root-canal segmentation, CBCT–IOS registration, CBCT-to-clinical-record prediction (tasks inferred from the challenge paper titles)"
+    url: https://nixy495.github.io/miccai2026/
+
+datasets_introduced:
+  - {name: ToothFairy3, modality: CBCT, content: "532 labelled volumes released, 77 classes", source: "https://ditto.ing.unimore.it/", licence: to check}
+  - {name: "CBCT-Report (ontology-grounded reports)", modality: CBCT + text, content: "893 reports on 529 ToothFairy3 volumes, OWL ontology", source: "https://github.com/AImageLab-zip/CBCT-Report", licence: to check}
+  - {name: "ToothFairy4 / Bite2Text challenge data", modality: "CBCT + reports ; IOS + photos + reports", content: "see challenge site", source: "https://ditto.ing.unimore.it/", licence: to check}
+  - {name: "Multi-view intraoral photograph dataset (ODIN_024)", modality: Intraoral photos, content: "tooth segmentation", source: "see paper", licence: to check}

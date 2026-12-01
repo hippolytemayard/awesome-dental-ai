@@ -1,0 +1,404 @@
+search:
+  date: '2026-12-01'
+  coverage_midl: 'MIDL 2020-2026: all seven PMLR volumes (v121, v143, v172, v227, v250, v301, v315) read in full by title. MIDL short papers (not in PMLR) not covered.'
+  coverage_other: 'Every other venue: NOT systematic. Entries come from two lab publication pages and web searches; expect many missing papers.'
+conferences:
+- venue: MIDL
+  year: 2020
+  title: Locating Cephalometric X-Ray Landmarks with Foveated Pyramid Attention
+  first_author: Logan Gilmour
+  modality: Lateral cephalogram
+  task: Landmarks
+  scope: core
+  ref: PMLR 121:262-276
+  url: https://proceedings.mlr.press/v121/
+- venue: MIDL
+  year: 2022
+  title: Interpretable and Interactive Deep Multiple Instance Learning for Dental Caries Classification in Bitewing X-rays
+  first_author: Benjamin Bergner
+  modality: Bitewing
+  task: Classification
+  scope: core
+  ref: PMLR 172:130-149
+  url: https://proceedings.mlr.press/v172/
+- venue: MIDL
+  year: 2022
+  title: Unsupervised Pre-training Improves Tooth Segmentation in 3-Dimensional Intraoral Mesh Scans
+  first_author: Xiaoxuan He
+  modality: IOS
+  task: Segmentation
+  scope: core
+  ref: PMLR 172:493-507
+  url: https://proceedings.mlr.press/v172/
+- venue: MIDL
+  year: 2023
+  title: Model Adaptive Tooth Segmentation
+  first_author: Ruizhe Chen
+  modality: IOS
+  task: Segmentation
+  scope: core
+  ref: PMLR 227:775-798
+  url: https://proceedings.mlr.press/v227/
+  modality_check: true
+- venue: MIDL
+  year: 2025
+  title: 'Learning from a Few Shots: Data-efficient Cervical Vertebral Maturation Assessment'
+  first_author: ''
+  modality: Lateral cephalogram
+  task: Staging
+  scope: core
+  ref: PMLR 301:1403-1417
+  url: https://proceedings.mlr.press/v301/
+  scope_check: true
+- venue: MIDL
+  year: 2026
+  title: Flow Matching for 3D Craniofacial Skeletal Data Generation
+  first_author: Melacini
+  modality: CBCT / CT
+  task: Generation
+  scope: adjacent
+  ref: PMLR 315:1044-1064
+  url: https://proceedings.mlr.press/v315/
+- venue: CVPR
+  year: 2019
+  title: 'ToothNet: Automatic Tooth Instance Segmentation and Identification from Cone Beam CT Images'
+  first_author: Zhiming Cui
+  modality: CBCT
+  task: Segmentation
+  scope: core
+- venue: CVPR
+  year: 2021
+  title: 'TSGCNet: Discriminative Geometric Feature Learning with Two-Stream Graph Convolutional Network for 3D Dental Model Segmentation'
+  first_author: Lingming Zhang
+  modality: IOS
+  task: Segmentation
+  scope: core
+- venue: CVPR
+  year: 2022
+  title: Improving Segmentation of the Inferior Alveolar Nerve through Deep Label Propagation
+  first_author: Marco Cipriano
+  modality: CBCT
+  task: Segmentation / dataset
+  scope: core
+- venue: CVPR
+  year: 2024
+  title: 'Teeth-SEG: An Efficient Instance Segmentation Framework for Orthodontic Treatment based on Multi-Scale Aggregation and Anthropic Prior Knowledge'
+  first_author: Bo Zou
+  modality: Intraoral photos
+  task: Segmentation
+  scope: core
+  ref: pp. 11601-11610
+  url: https://openaccess.thecvf.com/content/CVPR2024/html/Zou_Teeth-SEG_An_Efficient_Instance_Segmentation_Framework_for_Orthodontic_Treatment_based_CVPR_2024_paper.html
+- venue: CVPR
+  year: 2025
+  title: Segmenting Maxillofacial Structures in CBCT Volumes
+  first_author: Federico Bolelli
+  modality: CBCT
+  task: Segmentation / dataset (ToothFairy2)
+  scope: core
+  ref: pp. 5238-5248
+  url: https://openaccess.thecvf.com/content/CVPR2025/html/Bolelli_Segmenting_Maxillofacial_Structures_in_CBCT_Volumes_CVPR_2025_paper.html
+- venue: CVPR
+  year: 2025
+  title: 3D Dental Model Segmentation with Geometrical Boundary Preserving
+  first_author: ''
+  modality: IOS
+  task: Segmentation
+  scope: core
+  code: https://github.com/XiShuFan/CrossTooth_CVPR2025
+- venue: CVPR
+  year: 2025
+  title: 'OralXrays-9: Towards Hospital-Scale Panoramic X-ray Anomaly Detection via Personalized Multi-Object Query-Aware Mining'
+  first_author: ''
+  modality: Panoramic
+  task: Detection / dataset
+  scope: core
+  code: https://github.com/Binz-Chan/CVPR2025_OralXrays-9
+- venue: CVPR
+  year: 2026
+  title: Photo-Guided Tooth Segmentation on 3D Oral Scan Model
+  first_author: Shaojie Zhuang
+  modality: IOS + intraoral photos
+  task: Segmentation
+  scope: core
+  url: https://cvpr.thecvf.com/virtual/2026/poster/36682
+- venue: ECCV
+  year: 2020
+  title: 'TANet: Towards Fully Automatic Tooth Arrangement'
+  first_author: Guodong Wei
+  modality: IOS
+  task: Tooth alignment
+  scope: core
+- venue: ECCV
+  year: 2026
+  title: Do Multimodal LLMs Understand Intraoral Dental Data? Dataset, Platform, and Baselines
+  first_author: Luca Lumetti
+  modality: IOS / intraoral
+  task: VLM benchmark / dataset
+  scope: core
+- venue: NeurIPS (Datasets and Benchmarks)
+  year: 2025
+  title: 'Towards Better Dental AI: A Multimodal Benchmark and Instruction Dataset for Panoramic X-ray Analysis'
+  first_author: Jing Hao
+  modality: Panoramic
+  task: VLM benchmark / dataset (MMOral)
+  scope: core
+  url: https://arxiv.org/abs/2509.09254
+- venue: AAAI
+  year: 2024
+  title: 'NeBLa: Neural Beer-Lambert for 3D Reconstruction of Oral Structures from Panoramic Radiographs'
+  first_author: ''
+  modality: Panoramic → 3D
+  task: Reconstruction
+  scope: core
+  ref: pp. 4433-4441
+  title_check: true
+- venue: BMVC
+  year: 2023
+  title: 3D Structure-guided Network for Tooth Alignment in 2D Photograph
+  first_author: Yulong Dou
+  modality: Facial / intraoral photos
+  task: Generation
+  scope: core
+  code: https://github.com/ShanghaiTech-IMPACT/3D-Structure-guided-Network-for-Tooth-Alignment-in-2D-Photograph
+- venue: IPMI
+  year: 2021
+  title: Hierarchical Morphology-Guided Tooth Instance Segmentation from CBCT Images
+  first_author: Zhiming Cui
+  modality: CBCT
+  task: Segmentation
+  scope: core
+- venue: ISBI
+  year: 2020
+  title: Center-Sensitive and Boundary-Aware Tooth Instance Segmentation and Classification from Cone-Beam CT
+  first_author: Wu
+  modality: CBCT
+  task: Segmentation
+  scope: core
+- venue: ISBI
+  year: 2023
+  title: Dental Anatomy Segmentation from Cone Beam CT Images
+  first_author: Minhui Tan
+  modality: CBCT
+  task: Segmentation
+  scope: core
+- venue: ISBI
+  year: 2024
+  title: Sparse Anatomical Prompt Semi-Supervised Learning with Masked Image Modeling for CBCT Tooth Segmentation
+  first_author: ''
+  modality: CBCT
+  task: Segmentation
+  scope: core
+  ref: p. 1427
+- venue: ISBI
+  year: 2024
+  title: 'FDNet: Feature Decoupled Segmentation Network for Tooth CBCT Image'
+  first_author: ''
+  modality: CBCT
+  task: Segmentation
+  scope: core
+  ref: p. 2325
+- venue: ICPR
+  year: 2024
+  title: 'Location Matters: Harnessing Spatial Information to Enhance the Segmentation of the Inferior Alveolar Canal in CBCTs'
+  first_author: Luca Lumetti
+  modality: CBCT
+  task: Segmentation
+  scope: core
+- venue: ICIAP
+  year: 2023
+  title: 'Annotating the Inferior Alveolar Canal: the Ultimate Tool'
+  first_author: Luca Lumetti
+  modality: CBCT
+  task: Annotation tool
+  scope: core
+- venue: VISAPP
+  year: 2021
+  title: A Cone Beam Computed Tomography Annotation Tool for Automatic Detection of the Inferior Alveolar Nerve Canal
+  first_author: Cristian Mercadante
+  modality: CBCT
+  task: Annotation tool
+  scope: core
+- venue: VISAPP
+  year: 2024
+  title: Teeth Localization and Lesion Segmentation in CBCT Images using SpatialConfiguration-Net and U-Net
+  first_author: Arnela Hadzic
+  modality: CBCT
+  task: Detection / segmentation
+  scope: core
+  url: https://arxiv.org/abs/2312.12189
+- venue: ODIN @ MICCAI
+  year: 2025
+  title: 'Bits2Bites: Intra-oral Scans Occlusal Classification'
+  first_author: Lorenzo Borghi
+  modality: IOS
+  task: Classification
+  scope: core
+journals:
+- venue: Nature Communications
+  year: 2022
+  title: A Fully Automatic AI System for Tooth and Alveolar Bone Segmentation from Cone-beam CT Images
+  first_author: Zhiming Cui
+  modality: CBCT
+  task: Segmentation
+  scope: core
+  code: https://github.com/ErdanC/Tooth-and-alveolar-bone-segmentation-from-CBCT
+- venue: Medical Image Analysis
+  year: 2020
+  title: 'TSegNet: An Efficient and Accurate Tooth Segmentation Network on 3D Dental Model'
+  first_author: Zhiming Cui
+  modality: IOS
+  task: Segmentation
+  scope: core
+- venue: Medical Image Analysis
+  year: 2025
+  title: 'CLIK-Diffusion: Clinical Knowledge-informed Diffusion Model for Tooth Alignment'
+  first_author: Yulong Dou
+  modality: IOS
+  task: Tooth alignment
+  scope: core
+  code: https://github.com/ShanghaiTech-IMPACT/CLIK-Diffusion
+- venue: Medical Image Analysis
+  year: 2026
+  title: 'CeLDA+: Prototypical Learning for Age-Robust Cephalometric Landmark Detection'
+  first_author: Han Wu
+  modality: Lateral cephalogram
+  task: Landmarks
+  scope: core
+  code: https://github.com/ShanghaiTech-IMPACT/CeLDA_plus
+- venue: Medical Image Analysis
+  year: 2026
+  title: 3D Craniofacial Generative Model for Surgical Planning in Mandibular Reconstruction
+  first_author: Chenfan Xu
+  modality: CT
+  task: Generation
+  scope: adjacent
+- venue: Medical Image Analysis
+  year: 2026
+  title: 'Multi-Structure Segmentation in CBCT Volumes: the ToothFairy2 Challenge'
+  first_author: Federico Bolelli
+  modality: CBCT
+  task: Challenge report
+  scope: core
+- venue: Medical Image Analysis
+  year: 2026
+  title: 'MICCAI STS 2024 challenge: Semi-supervised instance-level tooth segmentation in panoramic X-ray and CBCT images'
+  first_author: Y. Wang
+  modality: Panoramic + CBCT
+  task: Challenge report
+  scope: core
+  year_check: true
+- venue: IEEE Transactions on Medical Imaging
+  year: 2022
+  title: Structure-Aware Long Short-Term Memory Network for 3D Cephalometric Landmark Detection
+  first_author: Runnan Chen
+  modality: CBCT
+  task: Landmarks
+  scope: core
+- venue: IEEE Transactions on Medical Imaging
+  year: 2022
+  title: Semantic Graph Attention with Explicit Anatomical Association Modeling for Tooth Segmentation from CBCT Images
+  first_author: Pengcheng Li
+  modality: CBCT
+  task: Segmentation
+  scope: core
+- venue: IEEE Transactions on Medical Imaging
+  year: 2023
+  title: 'DTR-Net: Dual-space 3D Tooth Model Reconstruction from Panoramic X-ray Images'
+  first_author: Lanzhuju Mei
+  modality: Panoramic → 3D
+  task: Reconstruction
+  scope: core
+- venue: IEEE Transactions on Medical Imaging
+  year: 2024
+  title: 'Segmenting the Inferior Alveolar Canal in CBCT Volumes: the ToothFairy Challenge'
+  first_author: Federico Bolelli
+  modality: CBCT
+  task: Challenge report
+  scope: core
+- venue: IEEE Transactions on Medical Imaging
+  year: 2025
+  title: Structure-Preserving Two-Stage Diffusion Model for CBCT Metal Artifact Reduction
+  first_author: Xingyue Wang
+  modality: CBCT
+  task: Metal artifact reduction
+  scope: core
+- venue: IEEE Journal of Biomedical and Health Informatics
+  year: 2025
+  title: 'ToothSeg: Robust Tooth Instance Segmentation and Numbering in CBCT using Deep Learning and Self-Correction'
+  first_author: Niels van Nistelrooij
+  modality: CBCT
+  task: Segmentation
+  scope: core
+  code: https://github.com/MIC-DKFZ/ToothSeg
+- venue: npj Digital Medicine
+  year: 2025
+  title: 'A Novel AI-Powered Radiographic Analysis Surpasses Specialists in Stage II–IV Periodontitis Detection: A Multicenter Diagnostic Study'
+  first_author: Yuan Li
+  modality: Radiographs
+  task: Clinical validation
+  scope: core
+- venue: Cell Reports Medicine
+  year: 2025
+  title: 'PerioAI: A digital system for periodontal disease diagnosis from an intra-oral scan and cone-beam CT image'
+  first_author: Minhui Tan
+  modality: IOS + CBCT
+  task: Diagnosis
+  scope: core
+- venue: Journal of Dentistry
+  year: 2025
+  title: Fully Automated Evaluation of Condylar Remodeling After Orthognathic Surgery in Skeletal Class II Patients Using Deep Learning and Landmarks
+  first_author: Wei Jia
+  modality: CBCT
+  task: Landmarks
+  scope: adjacent
+  code: https://github.com/ShanghaiTech-IMPACT/FACE/
+- venue: IEEE Transactions on Multimedia
+  year: 2023
+  title: Robust Hybrid Learning for Automatic Teeth Segmentation and Labeling on 3D Dental Models
+  first_author: Shaojie Zhuang
+  modality: IOS
+  task: Segmentation
+  scope: core
+- venue: IEEE Access
+  year: 2022
+  title: 'Deep Segmentation of the Mandibular Canal: a New 3D Annotated Dataset of CBCT Volumes'
+  first_author: Marco Cipriano
+  modality: CBCT
+  task: Segmentation / dataset
+  scope: core
+- venue: IEEE Access
+  year: 2024
+  title: Enhancing Patch-Based Learning for the Segmentation of the Mandibular Canal
+  first_author: Luca Lumetti
+  modality: CBCT
+  task: Segmentation
+  scope: core
+- venue: Applied Sciences
+  year: 2023
+  title: 'Inferior Alveolar Canal Automatic Detection with Deep Learning CNNs on CBCTs: Development of a Novel Model and Release of Open-Source Dataset and Algorithm'
+  first_author: Mattia Di Bartolomeo
+  modality: CBCT
+  task: Segmentation / dataset
+  scope: core
+- venue: Computer Aided Geometric Design
+  year: 2021
+  title: Self-Attention Implicit Function Networks for 3D Dental Data Completion
+  first_author: Yuhan Ping
+  modality: IOS
+  task: Completion
+  scope: core
+- venue: Computer Aided Geometric Design
+  year: 2022
+  title: Dense Representative Tooth Landmark/Axis Detection Network on 3D Model
+  first_author: Guangshun Wei
+  modality: IOS
+  task: Landmarks
+  scope: core
+- venue: Dental Materials
+  year: 2023
+  title: Morphology and Mechanical Performance of Dental Crown Designed by 3D-DCGAN
+  first_author: Hao Ding
+  modality: IOS
+  task: Crown generation
+  scope: core

@@ -1,0 +1,124 @@
+edition: MICCAI 2023
+location: Vancouver, Canada
+sources:
+  main_index: https://conferences.miccai.org/2023/papers/
+search:
+  date: '2026-12-01'
+  coverage: 'Full title index screened twice (semantic pass + substring pass). The index gives titles and paper numbers only: authors and LNCS volume still to add.'
+  keywords:
+  - tooth
+  - teeth
+  - dental
+  - dentition
+  - CBCT
+  - cone-beam
+  - panoramic
+  - OPG
+  - intraoral
+  - IOS
+  - cephalometric
+  - mandible
+  - jaw
+  - TMJ
+  - caries
+  - periodontal
+  - periapical
+  - orthodontic
+  - gingiva
+  - oral
+  - maxillofacial
+  - craniofacial
+  - orthognathic
+  - root canal
+  - pulp
+  - crown
+  - occlusion
+  - alveolar
+  - implant
+  - facial
+  - skull
+main_conference:
+- title: 3D Dental Mesh Segmentation Using Semantics-Based Feature Learning with Graph-Transformer
+  modality: IOS
+  task: Segmentation
+  scope: core
+  number: '002'
+- title: 3D Teeth Reconstruction from Panoramic Radiographs using Neural Implicit Functions
+  modality: Panoramic → 3D
+  task: Reconstruction
+  scope: core
+  number: '005'
+- title: A Semantic-guided and Knowledge-based Generative Framework for Orthodontic Visual Outcome Preview
+  modality: Facial / intraoral photos
+  task: Generation
+  scope: core
+  number: '024'
+  modality_check: true
+- title: Assignment Theory-Augmented Neural Network for Dental Arch Labeling
+  modality: IOS
+  task: Tooth labelling
+  scope: core
+  number: '076'
+- title: Automatic Segmentation of Internal Tooth Structure from CBCT Images using Hierarchical Deep Learning
+  modality: CBCT
+  task: Segmentation
+  scope: core
+  number: 084
+- title: Coupling Bracket Segmentation and Tooth Surface Reconstruction on 3D Dental Models
+  modality: IOS
+  task: Segmentation / reconstruction
+  scope: core
+  number: '152'
+- title: Diffusion-Based Hierarchical Multi-Label Object Detection to Analyze Panoramic Dental X-rays
+  modality: Panoramic
+  task: Detection
+  scope: core
+  number: '205'
+- title: From Mesh Completion to AI Designed Crown
+  modality: IOS
+  task: Crown generation
+  scope: core
+  number: '288'
+- title: 'HC-Net: Hybrid Classification Network for Automatic Periodontal Disease Diagnosis'
+  modality: Panoramic
+  task: Classification
+  scope: core
+  number: '316'
+  modality_check: true
+- title: 'TCEIP: Text Condition Embedded Regression Network for Dental Implant Position Prediction'
+  modality: CBCT
+  task: Implant planning
+  scope: core
+  number: '641'
+- title: Transformer-based tooth segmentation, identification and pulp calcification recognition in CBCT
+  modality: CBCT
+  task: Segmentation / classification
+  scope: core
+  number: '670'
+- title: 'TSegFormer: 3D Tooth Segmentation in Intraoral Scans with Geometry Guided Transformer'
+  modality: IOS
+  task: Segmentation
+  scope: core
+  number: '678'
+  links:
+    arxiv: https://arxiv.org/abs/2311.13234
+- title: Soft-tissue Driven Craniomaxillofacial Surgical Planning
+  modality: CT / surface
+  task: Surgical planning
+  scope: adjacent
+  number: '610'
+- title: Spatiotemporal Incremental Mechanics Modeling of Facial Tissue Change
+  modality: CT / surface
+  task: Surgical simulation
+  scope: adjacent
+  number: '615'
+excluded_keyword_only:
+- Point Cloud Diffusion Models for Automatic Implant Generation
+- 'Anatomical Landmark Detection Using a Multiresolution Learning Approach with a Hybrid Transformer-CNN Model (may use a cephalometric benchmark: to check)'
+satellites_and_challenges:
+- name: STS 2023 (SemiToothSeg) challenge
+  detail: LNCS 14623, 16 papers
+  verified: true
+- name: ToothFairy, DENTEX, CL-Detection 2023 challenges; DGM4MICCAI workshop
+  detail: from memory, not checked against a source
+  verified: false

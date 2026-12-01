@@ -1,0 +1,92 @@
+models_and_benchmarks:
+- name: MMOral / OralGPT
+  what: Panoramic X-ray instruction dataset, benchmark and VLM (NeurIPS 2025 D&B)
+  links:
+  - https://arxiv.org/abs/2509.09254
+  - https://github.com/isjinghao/OralGPT
+  - https://huggingface.co/OralGPT
+- name: arXiv 2511.22055
+  what: Cited by IOSVLM next to OralGPT-Omni; title not read yet
+  links:
+  - https://arxiv.org/abs/2511.22055
+  check: true
+- name: OralGPT-Plus
+  what: Agentic VLM with visual tools for panoramic analysis; MMOral-X benchmark
+  links:
+  - https://arxiv.org/abs/2603.06366
+- name: OralAgent
+  what: Repository given as seed; content not read yet
+  links:
+  - https://github.com/isjinghao/OralAgent
+  check: true
+- name: T-Mamba
+  what: Seed paper and repository; title not read yet
+  links:
+  - https://arxiv.org/abs/2404.01065
+  - https://github.com/isjinghao/T-Mamba
+  check: true
+- name: DentalVLM
+  what: Code of 'Prompting Vision-Language Models for Dental Notation Aware Abnormality Detection' (MICCAI 2024)
+  links:
+  - https://github.com/chenlindu/DentalVLM
+- name: U-Mamba2 / U-Mamba2-SSL
+  what: CBCT segmentation models, ToothFairy3 and STSR 2025 entries
+  links:
+  - https://arxiv.org/abs/2509.12069
+  - https://arxiv.org/abs/2509.20154
+  - https://github.com/zhiqin1998/UMamba2
+- name: ToothSeg
+  what: CBCT tooth instance segmentation and numbering, code and models
+  links:
+  - https://github.com/MIC-DKFZ/ToothSeg
+- name: CephViT
+  what: Cephalometric landmark model (ODIN 2026)
+  links:
+  - https://arxiv.org/abs/2608.16535
+challenge_reports:
+- name: 3DTeethSeg'22
+  links:
+  - https://arxiv.org/abs/2305.18277
+- name: 3DTeethLand (MICCAI 2024)
+  links:
+  - https://arxiv.org/abs/2512.08323
+- name: STS 2023
+  links:
+  - https://arxiv.org/abs/2407.13246
+- name: ODIN 2026 (ToothFairy4, Bite2Text)
+  links:
+  - https://odin2026.grand-challenge.org/
+  - https://zenodo.org/records/19727377
+groups:
+- name: IMPACT Lab, ShanghaiTech University (Zhiming Cui)
+  links:
+  - https://shanghaitech-impact.github.io/publications/
+  - https://github.com/ShanghaiTech-IMPACT/
+  focus: CBCT, IOS, cephalometry, tooth alignment, periodontal diagnosis
+- name: AImageLab, University of Modena and Reggio Emilia (Federico Bolelli, Costantino Grana, Luca Lumetti)
+  links:
+  - https://federicobolelli.it/pages/all-pubs.html
+  - https://ditto.ing.unimore.it/
+  - https://odin-workshops.org/2026/
+  focus: ToothFairy series, ODIN workshop, CBCT segmentation and reporting
+- name: Radboud University Medical Center (Shankeeth Vinayahalingam, Niels van Nistelrooij)
+  links: []
+  focus: ToothSeg, challenge co-organisation
+- name: CRNS Sfax, SMARTS Laboratory (Achraf Ben-Hamadou)
+  links:
+  - https://crns-smartvision.github.io/teeth3ds/
+  focus: Teeth3DS+, 3DTeethSeg, 3DTeethLand, intraoral scans
+- name: ZJU-UIUC Institute, Zhejiang University (Zuozhu Liu)
+  links: []
+  focus: IOS segmentation and VLMs (TSegFormer, IOSVLM, PX2Tooth)
+- name: Shandong University (Yuanfeng Zhou, Guangshun Wei)
+  links: []
+  focus: IOS segmentation, agents, cephalometry (TSegAgent, DentMamba)
+- name: Monash University (Zongyuan Ge)
+  links: []
+  focus: Panoramic agents (OPGAgent)
+- name: OralGPT authors (Jing Hao et al.)
+  links:
+  - https://github.com/isjinghao
+  - https://huggingface.co/OralGPT
+  focus: Dental VLMs and benchmarks

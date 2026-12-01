@@ -1,0 +1,789 @@
+search:
+  date: '2026-12-01'
+  method: 'Two tiers. ''source'': the dataset''s own page, repository or paper was read (size, access, licence as stated there). ''review'': the row comes only from Table 1 of Zhou et al., ''Deep Learning in Dental Image Analysis: A Systematic Review of Datasets, Methodologies, and Emerging Challenges''
+    (arXiv 2510.20634), and still has to be opened.'
+  not_read:
+  - 'PMC11633071 (Uribe et al., review of public dental datasets): blocked by a browser check'
+  - Individual Ditto dataset pages other than ToothFairy3
+  - Zenodo, OSF and Kaggle licence fields
+datasets:
+- name: ToothFairy3
+  group: CBCT
+  modality: CBCT
+  size: 532 volumes (417 + 63 + 52), 2 scanners
+  task: '77 classes: teeth, pulps, canals, bones, sinuses'
+  year: 2025
+  licence: CC BY-NC-SA 4.0
+  commercial_use: 'no'
+  access: account required
+  link: https://ditto.ing.unimore.it/toothfairy3
+  paper: MICCAI 2026
+  checked: source
+  note: ''
+- name: ToothFairy2
+  group: CBCT
+  modality: CBCT
+  size: 480 volumes
+  task: 42 maxillofacial classes
+  year: 2024
+  licence: not stated on index page
+  commercial_use: unclear
+  access: account required
+  link: https://ditto.ing.unimore.it/toothfairy2
+  paper: CVPR 2025; MedIA 2026
+  checked: source
+  note: The review prints 530.
+- name: ToothFairy
+  group: CBCT
+  modality: CBCT
+  size: 153 dense + 290 sparse volumes
+  task: Inferior alveolar canal
+  year: 2023
+  licence: not stated on index page
+  commercial_use: unclear
+  access: account required
+  link: https://ditto.ing.unimore.it/toothfairy
+  paper: IEEE TMI 2024
+  checked: source
+  note: The review prints 347.
+- name: Maxillo
+  group: CBCT
+  modality: CBCT
+  size: 91 dense + 256 sparse volumes
+  task: Inferior alveolar canal
+  year: 2022
+  licence: not stated on index page
+  commercial_use: unclear
+  access: account required
+  link: https://ditto.ing.unimore.it/maxillo
+  paper: CVPR 2022; IEEE Access 2022
+  checked: source
+  note: ''
+- name: ToothFairy4
+  group: CBCT
+  modality: CBCT + reports
+  size: 625 cases
+  task: Surgical report generation
+  year: 2026
+  licence: not stated on index page
+  commercial_use: unclear
+  access: account required
+  link: https://ditto.ing.unimore.it/toothfairy4
+  paper: ODIN 2026
+  checked: source
+  note: ''
+- name: CBCT-Report
+  group: CBCT
+  modality: CBCT + reports
+  size: 893 reports on 529 ToothFairy3 volumes
+  task: Ontology-grounded findings (13 types)
+  year: 2026
+  licence: not checked
+  commercial_use: unclear
+  access: public repository
+  link: https://github.com/AImageLab-zip/CBCT-Report
+  paper: MICCAI 2026
+  checked: source
+  note: ''
+- name: Pulpy3D
+  group: CBCT
+  modality: CBCT
+  size: 423 volumes
+  task: '19 classes: pulp, root canals, IAN (semantic + instance)'
+  year: 2024
+  licence: not stated on index page
+  commercial_use: unclear
+  access: account required
+  link: https://ditto.ing.unimore.it/pulpy3d
+  paper: MICCAI 2024
+  checked: source
+  note: The review prints 548.
+- name: Cui et al. multi-centre CBCT
+  group: CBCT
+  modality: CBCT
+  size: 50 raw scans released (the review prints 150)
+  task: Tooth and alveolar bone segmentation
+  year: 2022
+  licence: non-commercial academic use
+  commercial_use: 'no'
+  access: application form
+  link: https://github.com/ErdanC/Tooth-and-alveolar-bone-segmentation-from-CBCT
+  paper: Nature Communications 2022
+  checked: source
+  note: ''
+- name: STS-3D-Tooth
+  group: CBCT
+  modality: CBCT
+  size: 148,400 unlabelled scans + 8,800 masks (paper figures; slices, not volumes, to confirm)
+  task: Tooth segmentation, semi-supervised
+  year: 2025
+  licence: CC BY 4.0 per a Hugging Face mirror; Zenodo record to check
+  commercial_use: unclear
+  access: open (Zenodo)
+  link: https://zenodo.org/records/10597292
+  paper: Scientific Data 2025
+  checked: source
+  note: A Hugging Face mirror describes 371 volumes, 32 labelled.
+- name: GEPAR3D external test set
+  group: CBCT
+  modality: CBCT
+  size: Scans from 2 Polish centres + masks derived from Cui et al.
+  task: Tooth segmentation with roots
+  year: 2025
+  licence: not checked
+  commercial_use: unclear
+  access: restricted (Zenodo)
+  link: https://zenodo.org/records/15739014
+  paper: MICCAI 2025
+  checked: source
+  note: ''
+- name: MMDental
+  group: CBCT
+  modality: CBCT + medical records
+  size: 660 patients
+  task: Records, diagnoses, follow-ups
+  year: 2025
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: https://www.nature.com/articles/s41597-025-05398-7
+  paper: Scientific Data 2025
+  checked: source
+  note: ''
+- name: CTooth
+  group: CBCT
+  modality: CBCT
+  size: 22 volumes
+  task: Tooth segmentation
+  year: 2022
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: ''
+- name: CTooth+
+  group: CBCT
+  modality: CBCT
+  size: 168 volumes
+  task: Tooth segmentation
+  year: 2022
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: https://link.springer.com/chapter/10.1007/978-3-031-17027-0_7
+  paper: DALI workshop 2022
+  checked: review
+  note: ''
+- name: NKUT
+  group: CBCT
+  modality: CBCT
+  size: 133 volumes
+  task: Tooth and alveolar bone segmentation
+  year: 2024
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: ''
+- name: Liang et al.
+  group: CBCT
+  modality: CBCT
+  size: 300 volumes
+  task: Tooth and pulp / root canal segmentation
+  year: 2024
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: ''
+- name: Sehar et al.
+  group: CBCT
+  modality: CBCT
+  size: 105 volumes
+  task: Tooth segmentation
+  year: 2025
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: ''
+- name: STS 2023 / 2024 / 2025 challenge data
+  group: CBCT
+  modality: CBCT + panoramic (2023-24), CBCT + IOS (2025)
+  size: 580 + 6,500 (2023); 350 + 2,400 (2024); 780 (2025)
+  task: Tooth and pulp segmentation, CBCT-IOS registration
+  year: 2025
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: ''
+- name: TED
+  group: Panoramic
+  modality: Panoramic
+  size: 12,451 images (10k train / 2.45k test), 23 GB
+  task: Detection, segmentation
+  year: 2024
+  licence: MIT (Hugging Face tag)
+  commercial_use: yes, per tag
+  access: open
+  link: https://huggingface.co/datasets/Bryceee/TED
+  paper: T-Mamba
+  checked: source
+  note: ''
+- name: MMOral
+  group: Panoramic
+  modality: Panoramic + text
+  size: 20,563 images, 1.3M instruction instances
+  task: VLM instruction data and benchmark
+  year: 2025
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: https://arxiv.org/abs/2509.09254
+  paper: NeurIPS 2025 D&B
+  checked: source
+  note: ''
+- name: DENTEX
+  group: Panoramic
+  modality: Panoramic
+  size: 3,903 images incl. 1,571 unlabelled (review count)
+  task: Quadrant, enumeration, diagnosis boxes
+  year: 2023
+  licence: 'CONFLICT: paper says CC BY, Hugging Face card says CC BY-NC-SA 4.0'
+  commercial_use: unclear
+  access: open
+  link: https://huggingface.co/datasets/ibrahimhamamci/DENTEX
+  paper: arXiv 2305.19112
+  checked: source
+  note: Treat as non-commercial until clarified.
+- name: OralXrays-9
+  group: Panoramic
+  modality: Panoramic
+  size: hospital-scale (count not read)
+  task: 9 anomaly classes, detection
+  year: 2025
+  licence: not checked
+  commercial_use: unclear
+  access: public repository
+  link: https://github.com/Binz-Chan/CVPR2025_OralXrays-9
+  paper: CVPR 2025
+  checked: source
+  note: ''
+- name: STS-2D-Tooth
+  group: Panoramic
+  modality: Panoramic
+  size: 4,000 images, 900 masks (children and adults)
+  task: Tooth segmentation, semi-supervised
+  year: 2025
+  licence: Zenodo record to check
+  commercial_use: unclear
+  access: open (Zenodo)
+  link: https://zenodo.org/records/10597292
+  paper: Scientific Data 2025
+  checked: source
+  note: ''
+- name: DVCT
+  group: Panoramic
+  modality: Panoramic + intraoral verification
+  size: 2,000 images
+  task: Caries, dual-verified
+  year: 2025
+  licence: non-commercial academic use
+  commercial_use: 'no'
+  access: application form
+  link: https://github.com/ShanghaiTech-IMPACT/DVCTNet
+  paper: MICCAI 2025
+  checked: source
+  note: ''
+- name: PerioDet benchmark
+  group: Panoramic
+  modality: Panoramic
+  size: large-scale (count not read)
+  task: Apical periodontitis detection
+  year: 2025
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: MICCAI 2025
+  checked: review
+  note: Listed from the MICCAI 2025 paper title; dataset page not read.
+- name: DentalDS
+  group: Panoramic
+  modality: Panoramic
+  size: 2,583 images
+  task: Pediatric dental development staging
+  year: 2025
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: MICCAI 2025 (per review)
+  checked: review
+  note: ''
+- name: TDD (Tufts Dental Database)
+  group: Panoramic
+  modality: Panoramic
+  size: 1,000 images
+  task: Tooth segmentation, multimodal labels
+  year: 2021
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: IEEE JBHI 2021
+  checked: review
+  note: ''
+- name: Pediatric panoramic (Zhang et al.)
+  group: Panoramic
+  modality: Panoramic
+  size: 100 images
+  task: Caries segmentation, disease detection
+  year: 2023
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: Scientific Data 2023
+  checked: review
+  note: ''
+- name: Dong et al.
+  group: Panoramic
+  modality: Panoramic
+  size: 673 images
+  task: Maturity staging
+  year: 2023
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: ''
+- name: MLUA
+  group: Panoramic
+  modality: Panoramic
+  size: 1,000 images
+  task: Caries segmentation
+  year: 2023
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: https://github.com/Zzz512/MLUA
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: ''
+- name: DC1000
+  group: Panoramic
+  modality: Panoramic + bitewing
+  size: 2,986 images
+  task: Caries segmentation
+  year: 2023
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: ''
+- name: Li et al. multi-hospital
+  group: Panoramic
+  modality: Panoramic
+  size: 6,536 images
+  task: Lesion detection and classification
+  year: 2024
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: ''
+- name: Dental OPG X-ray / LMCD-OR
+  group: Panoramic
+  modality: Panoramic
+  size: 232 images
+  task: Lesion detection and classification
+  year: 2024
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: https://pmc.ncbi.nlm.nih.gov/articles/PMC11479543/
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: ''
+- name: TRPR
+  group: Panoramic
+  modality: Panoramic + text
+  size: 8,029 images
+  task: Image-text pretraining
+  year: 2025
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: ''
+- name: Kaggle / community panoramic sets
+  group: Panoramic
+  modality: Panoramic
+  size: Loop 598; Pivoshenko 116; Silvres 13,932; Seifossadat 29,591; Ali 8,188; OPG Kennedy 622; Arya 70 and 335; Dental Radiography Team 1,272; Brahmi & Jdey 107
+  task: 'Mixed: segmentation, lesion detection, classification'
+  year: 2024
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: 'Community uploads: provenance and licence vary, check each one.'
+- name: PRAD-10K
+  group: Periapical / bitewing
+  modality: Periapical
+  size: 10,000 images
+  task: Anatomy-level segmentation, instruments
+  year: 2025
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: MICCAI 2025
+  checked: review
+  note: ''
+- name: Root Disease X-Ray
+  group: Periapical / bitewing
+  modality: Periapical
+  size: 6,578 images
+  task: Disease classification
+  year: 2024
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: ''
+- name: Dental X-Ray (Rad et al.)
+  group: Periapical / bitewing
+  modality: Periapical (table) / panoramic (text)
+  size: 120 images
+  task: Caries detection
+  year: 2016
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: ''
+- name: Tooth decay
+  group: Periapical / bitewing
+  modality: Periapical + photos
+  size: 8,579+ images
+  task: Lesion classification
+  year: 2024
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: ''
+- name: ISBI 2015 cephalometric
+  group: Cephalometric
+  modality: Lateral cephalogram
+  size: 400 images, 19 landmarks
+  task: Landmarks
+  year: 2015
+  licence: CC BY-SA 4.0 per the CL-Detection paper
+  commercial_use: yes, share-alike (to confirm)
+  access: ''
+  link: ''
+  paper: ISBI 2015 challenge
+  checked: source
+  note: ''
+- name: CL-Detection 2023
+  group: Cephalometric
+  modality: Lateral cephalogram
+  size: 600 images, 38 landmarks, 3 centres
+  task: Landmarks
+  year: 2023
+  licence: CC BY-NC-ND per the challenge paper
+  commercial_use: 'no'
+  access: challenge site
+  link: https://cl-detection2023.grand-challenge.org/
+  paper: arXiv 2409.15834
+  checked: source
+  note: ''
+- name: Aariz
+  group: Cephalometric
+  modality: Lateral cephalogram
+  size: 1,000 images, 29 landmarks, 7 devices
+  task: Landmarks, CVM stage
+  year: 2023
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: https://arxiv.org/abs/2302.07797
+  paper: arXiv 2302.07797
+  checked: source
+  note: ''
+- name: CephAdoAdu
+  group: Cephalometric
+  modality: Lateral cephalogram
+  size: 1,000 images (500 adult, 500 adolescent), 10 landmarks
+  task: Landmarks
+  year: 2024
+  licence: non-commercial academic use
+  commercial_use: 'no'
+  access: application form
+  link: https://github.com/ShanghaiTech-IMPACT/CeLDA/
+  paper: MICCAI 2024
+  checked: source
+  note: ''
+- name: CephaAdoAdu46 / 201
+  group: Cephalometric
+  modality: Lateral cephalogram
+  size: 2,950 images, 46 and 201 landmarks
+  task: Landmarks
+  year: 2026
+  licence: non-commercial academic use
+  commercial_use: 'no'
+  access: application form
+  link: https://github.com/ShanghaiTech-IMPACT/CeLDA_plus
+  paper: MedIA 2026
+  checked: source
+  note: ''
+- name: Teeth3DS+
+  group: Intraoral scans
+  modality: IOS
+  size: 1,800 scans, 900 patients; 340 scans with landmarks
+  task: Per-vertex FDI labels, instances, 6 landmark classes
+  year: 2023
+  licence: website is CC BY-SA 4.0; dataset licence to check on OSF
+  commercial_use: unclear
+  access: open (OSF)
+  link: https://osf.io/xctdy/
+  paper: arXiv 2210.06094
+  checked: source
+  note: ''
+- name: Bits2Bites
+  group: Intraoral scans
+  modality: IOS
+  size: 200 paired upper/lower scans
+  task: Occlusion classes
+  year: 2025
+  licence: not stated on index page
+  commercial_use: unclear
+  access: account required
+  link: https://ditto.ing.unimore.it/bits2bites
+  paper: ODIN 2025
+  checked: source
+  note: ''
+- name: Bite2Text
+  group: Intraoral scans
+  modality: IOS + photos + reports
+  size: 1,000 patients
+  task: Orthodontic report generation
+  year: 2026
+  licence: not stated on index page
+  commercial_use: unclear
+  access: account required
+  link: https://ditto.ing.unimore.it/bite2text
+  paper: ECCV 2026; ODIN 2026
+  checked: source
+  note: ''
+- name: Tooth Alignment (CLIK-Diffusion)
+  group: Intraoral scans
+  modality: 3D tooth models
+  size: 1,955 validated sets
+  task: Tooth alignment
+  year: 2025
+  licence: non-commercial academic use
+  commercial_use: 'no'
+  access: application form
+  link: https://github.com/ShanghaiTech-IMPACT/CLIK-Diffusion
+  paper: MedIA 2025
+  checked: source
+  note: ''
+- name: 3D-IOSSeg
+  group: Intraoral scans
+  modality: IOS
+  size: 440 scans (the review); 90 labelled per another paper
+  task: Tooth segmentation
+  year: 2024
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: https://github.com/MIVRC/Fast-TGCN-Pytorch-main
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: Counts disagree between sources.
+- name: Orthodontic Dental Dataset
+  group: Intraoral scans
+  modality: IOS
+  size: 1,060 scans
+  task: Tooth segmentation, landmarks
+  year: 2024
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: ''
+- name: IO150K
+  group: Intraoral scans
+  modality: IOS + photos
+  size: 150K
+  task: Tooth segmentation
+  year: 2024
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: CVPR 2024 (Teeth-SEG)
+  checked: review
+  note: ''
+- name: IOP-Compass
+  group: Intraoral photos and video
+  modality: Intraoral photos
+  size: 5,000 photos, 1,000 patients
+  task: View labels, tooth instance masks with FDI numbers
+  year: 2026
+  licence: not stated on index page
+  commercial_use: unclear
+  access: account required
+  link: https://ditto.ing.unimore.it/iop-compass
+  paper: ODIN 2026
+  checked: source
+  note: ''
+- name: AlphaDent
+  group: Intraoral photos and video
+  modality: DSLR intraoral photos
+  size: 1,200+ images, 295 patients
+  task: Instance segmentation, pathology
+  year: 2025
+  licence: '''open license'' per the paper, name not read'
+  commercial_use: unclear
+  access: ''
+  link: https://arxiv.org/abs/2507.22512
+  paper: arXiv 2507.22512
+  checked: source
+  note: ''
+- name: Annotated intraoral caries dataset
+  group: Intraoral photos and video
+  modality: Intraoral photos
+  size: '6,313 images (review: Faizan Ahmed)'
+  task: Caries detection
+  year: 2025
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: https://www.nature.com/articles/s41597-025-05647-9
+  paper: Scientific Data 2025
+  checked: review
+  note: Match between the review row and this paper to confirm.
+- name: FDTooth
+  group: Intraoral photos and video
+  modality: CBCT + intraoral photos
+  size: 241 cases
+  task: Fenestration and dehiscence detection
+  year: 2025
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: ''
+- name: Huang et al.
+  group: Intraoral photos and video
+  modality: Intraoral photos
+  size: 2,210 images
+  task: Tooth crack detection
+  year: 2025
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: ''
+- name: Dental Anatomy
+  group: Intraoral photos and video
+  modality: Intraoral photos
+  size: 724 images
+  task: Tooth detection
+  year: 2024
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: ''
+- name: Vident-lab
+  group: Intraoral photos and video
+  modality: Dental video
+  size: 1,000
+  task: Tooth segmentation, video enhancement
+  year: 2022
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: MICCAI 2022
+  checked: review
+  note: ''
+- name: Benchmark multimodal oro-dental dataset
+  group: Multimodal
+  modality: IOS + radiographs + text
+  size: 8.7K check-ups, 50K images
+  task: VLM benchmark
+  year: 2025
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: https://arxiv.org/abs/2511.04948
+  paper: arXiv 2511.04948
+  checked: review
+  note: ''
+- name: Multimodal Dental Dataset
+  group: Multimodal
+  modality: CBCT (8) + panoramic (329)
+  size: '337'
+  task: Multimodal learning
+  year: 2024
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: https://pmc.ncbi.nlm.nih.gov/articles/PMC11603170/
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: ''
+- name: PubMedVision (dental subset)
+  group: Multimodal
+  modality: Various
+  size: 14,212 dental images
+  task: Image-text pretraining
+  year: 2024
+  licence: not checked
+  commercial_use: unclear
+  access: ''
+  link: ''
+  paper: Zhou et al. 2025 review, Table 1
+  checked: review
+  note: ''

@@ -1,0 +1,272 @@
+edition: MICCAI 2024
+location: Marrakesh, Morocco
+sources:
+  main_index: https://papers.miccai.org/miccai-2024/
+search:
+  date: '2026-12-01'
+  coverage: Full main-conference index screened by title (11 chunks). Authors and LNCS volume from the index BibTeX.
+  keywords:
+  - tooth
+  - teeth
+  - dental
+  - dentition
+  - CBCT
+  - cone-beam
+  - panoramic
+  - OPG
+  - intraoral
+  - IOS
+  - cephalometric
+  - mandible
+  - jaw
+  - TMJ
+  - caries
+  - periodontal
+  - periapical
+  - orthodontic
+  - gingiva
+  - oral
+  - maxillofacial
+  - craniofacial
+  - orthognathic
+  - root canal
+  - pulp
+  - crown
+  - occlusion
+  - alveolar
+  - implant
+  - facial
+  - skull
+main_conference:
+- title: '3DPX: Progressive 2D-to-3D Oral Image Reconstruction with Hybrid MLP-CNN Networks'
+  modality: Panoramic → 3D
+  task: Reconstruction
+  scope: core
+  authors:
+  - Xiaoshuang Li
+  - Mingyuan Meng
+  - Zimo Huang
+  - Lei Bi
+  - Eduardo Delamare
+  - Dagan Feng
+  - Bin Sheng
+  - Jinman Kim
+  lncs: 15007
+- title: Automatic Mandibular Semantic Segmentation of Teeth Pulp Cavity and Root Canals, and Inferior Alveolar Nerve on Pulpy3D Dataset
+  modality: CBCT
+  task: Segmentation / dataset
+  scope: core
+  authors:
+  - Mahmoud Gamal
+  - Marwa Baraka
+  - Marwan Torki
+  lncs: 15008
+- title: 'Best of Both Modalities: Fusing CBCT and Intraoral Scan Data into a Single Tooth Image'
+  modality: CBCT + IOS
+  task: Registration / fusion
+  scope: core
+  authors:
+  - SaeHyun Kim
+  - Yongjin Choi
+  - Jincheol Na
+  - In-Seok Song
+  - You-Sun Lee
+  - Bo-Yeon Hwang
+  - Ho-Kyung Lim
+  - Seung Jun Baek
+  lncs: 15002
+- title: Cephalometric Landmark Detection across Ages with Prototypical Network
+  modality: Lateral cephalogram
+  task: Landmarks
+  scope: core
+  authors:
+  - Han Wu
+  - Chong Wang
+  - Lanzhuju Mei
+  - Tong Yang
+  - Min Zhu
+  - Dinggang Shen
+  - Zhiming Cui
+  lncs: 15005
+- title: 'DCrownFormer: Morphology-aware Point-to-Mesh Generation Transformer for Dental Crown Prosthesis from 3D Scan Data of Antagonist and Preparation Teeth'
+  modality: IOS
+  task: Crown generation
+  scope: core
+  authors:
+  - Su Yang
+  - Jiyong Han
+  - Sang-Heon Lim
+  - Ji-Yong Yoo
+  - SuJeong Kim
+  - Dahyun Song
+  - Sunjung Kim
+  - Jun-Min Kim
+  - Won-Jin Yi
+  lncs: 15006
+  title_check: true
+- title: 'FD-SOS: Vision-Language Open-Set Detectors for Bone Fenestration and Dehiscence Detection from Intraoral Images'
+  modality: Intraoral photos
+  task: Detection / VLM
+  scope: core
+  authors:
+  - Marawan Elbatel
+  - Keyuan Liu
+  - Yanqi Yang
+  - Xiaomeng Li
+  lncs: 15003
+- title: 'IOSSAM: Label Efficient Multi-View Prompt-Driven Tooth Segmentation'
+  modality: IOS
+  task: Segmentation
+  scope: core
+  authors:
+  - Xinrui Huang
+  - Dongming He
+  - Zhenming Li
+  - Xiaofan Zhang
+  - Xudong Wang
+  lncs: 15001
+- title: Prompting Vision-Language Models for Dental Notation Aware Abnormality Detection
+  modality: Panoramic
+  task: Detection / VLM
+  scope: core
+  authors:
+  - Chenlin Du
+  - Xiaoxuan Chen
+  - Jingyi Wang
+  - Junjie Wang
+  - Zhongsen Li
+  - Zongjiu Zhang
+  - Qicheng Lao
+  lncs: 15012
+  links:
+    page: https://papers.miccai.org/miccai-2024/626-Paper2968.html
+    code: https://github.com/chenlindu/DentalVLM
+  modality_check: true
+- title: 'PX2Tooth: Reconstructing the 3D Point Cloud Teeth from a Single Panoramic X-ray'
+  modality: Panoramic → 3D
+  task: Reconstruction
+  scope: core
+  authors:
+  - Wen Ma
+  - Huikai Wu
+  - Zikai Xiao
+  - Yang Feng
+  - Jian Wu
+  - Zuozhu Liu
+  lncs: 15003
+- title: 'Simplify Implant Depth Prediction as Video Grounding: A Texture Perceive Implant Depth Prediction Network'
+  modality: CBCT
+  task: Implant planning
+  scope: core
+  authors:
+  - Xinquan Yang
+  - Xuguang Li
+  - Xiaoling Luo
+  - Leilei Zeng
+  - Yudi Zhang
+  - Linlin Shen
+  - Yongqiang Deng
+  lncs: 15005
+  scope_check: true
+- title: Stochastic Anomaly Simulation for Maxilla Completion from Cone-Beam Computed Tomography
+  modality: CBCT
+  task: Completion
+  scope: core
+  authors:
+  - Yixiao Guo
+  - Yuru Pei
+  - Si Chen
+  - Zhi-bo Zhou
+  - Tianmin Xu
+  - Hongbin Zha
+  lncs: 15008
+- title: 'TAPoseNet: Teeth Alignment based on Pose estimation via multi-scale Graph Convolutional Network'
+  modality: IOS
+  task: Tooth alignment
+  scope: core
+  authors:
+  - Qingxin Deng
+  - Xunyu Yang
+  - Minghan Huang
+  - Landu Jiang
+  - Dian Zhang
+  lncs: 15012
+- title: 'TeethDreamer: 3D Teeth Reconstruction from Five Intra-oral Photographs'
+  modality: Intraoral photos
+  task: 3D reconstruction
+  scope: core
+  authors:
+  - Chenfan Xu
+  - Zhentao Liu
+  - Yuan Liu
+  - Yulong Dou
+  - Jiamin Wu
+  - Jiepeng Wang
+  - Minjiao Wang
+  - Dinggang Shen
+  - Zhiming Cui
+  lncs: 15007
+- title: Weakly Supervised Tooth Instance Segmentation on 3D Dental Models with Multi-Label Learning
+  modality: IOS
+  task: Segmentation
+  scope: core
+  authors:
+  - Haoyu Wang
+  - Kehan Li
+  - Jihua Zhu
+  - Fan Wang
+  - Chunfeng Lian
+  - Jianhua Ma
+  lncs: 15009
+- title: 'When 3D Partial Points Meets SAM: Tooth Point Cloud Segmentation with Sparse Labels'
+  modality: IOS
+  task: Segmentation
+  scope: core
+  authors:
+  - Yifan Liu
+  - Wuyang Li
+  - Cheng Wang
+  - Hui Chen
+  - Yixuan Yuan
+  lncs: 15011
+- title: 'DiRecT: Diagnosis and Reconstruction Transformer for Mandibular Deformity Assessment'
+  modality: CT / surface
+  task: Diagnosis / reconstruction
+  scope: adjacent
+  authors:
+  - Xuanang Xu
+  - Jungwook Lee
+  - Nathan Lampen
+  - Daeseung Kim
+  - Tianshu Kuang
+  - Hannah H. Deng
+  - Michael A. K. Liebschner
+  - Jaime Gateno
+  - Pingkun Yan
+  lncs: 15003
+- title: 'AutoSkull: Learning-based Skull Estimation for Automated Pipelines'
+  modality: 3D surface
+  task: Skull estimation
+  scope: adjacent
+  authors:
+  - Aleksandar Milojevic
+  - Daniel Peter
+  - Niko B. Huber
+  - Luis Azevedo
+  - Andrei Latyshev
+  - Irena Sailer
+  - Markus Gross
+  - Bernhard Thomaszewski
+  - Barbara Solenthaler
+  - Baran Gözcü
+  lncs: 15007
+excluded_keyword_only:
+- Improving cone-beam CT Image Quality with Knowledge Distillation-Enhanced Diffusion Model in Imbalanced Data Settings
+- Learning 3D Gaussians for Extremely Sparse-View Cone-Beam CT Reconstruction
+- 'SinoSynth: A Physics-based Domain Randomization Approach for Generalizable CBCT Image Enhancement'
+- Large-Scale 3D Infant Face Model
+- A New Cine-MRI Segmentation Method of Tongue Dorsum for Postoperative Swallowing Function Analysis
+satellites_and_challenges:
+- name: ToothFairy2, STS 2024, 3DTeethLand challenges
+  detail: from memory, not checked against a source
+  verified: false
